@@ -1,0 +1,377 @@
+## Cold open
+
+RICARDO: We bought all of them drinks. So if you're thinking about the cost per acquisition of a customer, fifteen bucks per customer, it's probably not the best, with the cost of drinks in Vegas.
+
+DOUG: And I think I had three of those drinks, so I guess that means forty-five bucks just for me.
+
+RICARDO: And we'd already acquired you before, so…
+
+DOUG: It's kind of like when I take my wife out, right? It's the same thing.
+
+ANNOUNCER: Welcome to The Two Authors' Podcast, an entertaining chat show hosted by bestselling mystery and thriller authors Douglas Pratt and Nicholas Harvey, in lively, humorous and informative conversation with distinguished guests who share their thoughts and experience about forging a successful author career.
+
+## Welcome from Author Nation in Las Vegas
+
+DOUG: Welcome to this week's show, recorded live from Author Nation in Las Vegas. You can tell by our crowd. Nicholas sounded very, very croony.
+
+NICK: I'm renting myself out for wedding songs and stuff like that.
+
+DOUG: Dulcet tones.
+
+NICK: Well, it's been brilliant here. We're on the morning of the third day, and we haven't seen the sun in three damn days.
+
+DOUG: Which really does feel like Vegas anyway. That's the whole thing. I do feel like when I get through with Vegas, I feel like Kid Rock.
+
+NICK: Well, I have to say my goal in life was to never mention Kid Rock on the show.
+
+DOUG: Trust me, it makes you feel better.
+
+NICK: All right, so we're going to chat with Joe and Suze, who put on the show, and a few other people from the show here. But first of all, the show as always is brought to you by the fabuloso Vellum formatting software.
+
+## Vellum's new AI feature and the backlash
+
+DOUG: Let's talk about Vellum a little bit. The Brads have had a tough couple of weeks, so it's been a little crazy. We've been teasing that they had a big update coming since NINC, and they put that out. It was a really cool update too. We were in the beta and got to take a peek at it, and then a handful of folks got upset because there's a feature that lets you automate with your AI. So you can hook it up to Claude or ChatGPT and do a bunch of functions with it.
+
+NICK: It's a feature.
+
+DOUG: Yeah, it's an option. You don't have to use it.
+
+NICK: And there have been some very strong opinions expressed. I think the key here is that everyone has a right to an opinion. You can use AI or not use AI in your author business. That's fine, that's your opinion, and I respect it all day long. But jumping on social media, going on witch hunts, screaming and making personal attacks is just not cool.
+
+DOUG: Where's that coming from? There are three people who work at Vellum, the two Brads and a lovely lady who we met here at the show, and they work their asses off. And we're not just saying this because they support the show. We're saying this because we support them. They've been big supporters of the indie community for, at this point, decades. So to get the backlash they did is kind of shitty.
+
+NICK: It's really shitty, and it's the way it happens, right? Then Jane Friedman, who is fantastic, does a brilliant newsletter. She has a free and a paid version.
+
+DOUG: She was on the show. If you don't get her newsletter, jump on there and get it, because she has tons of good information. She said a little bit about Vellum on there, and she was supportive of their situation.
+
+NICK: And it's simple. Use it, or don't use it. That's it. I'm talking about the feature. If you go in there, it's not like you're suddenly attacked by an AI monster. It's a feature that can be used or completely ignored. I think the people making the most noise are unfortunately a very noisy minority, and it's kind of a shame. Honestly, I personally think a lot of people should be spending a lot more time figuring out their careers rather than worrying about what other people do.
+
+DOUG: Yeah. Just remember there are people behind this, people who put a lot of effort into it.
+
+NICK: There are a lot more people who want to use this feature than are throwing their arms up in the air. It's a storm in a teacup. It's going to go round in a few circles and everyone's going to yell. The people who were yelling are probably going to hear this and yell some more.
+
+DOUG: I like being yelled at. Yell at us on Threads. I never go on Threads, so yell all you want on Threads.
+
+NICK: That might be nice. Go ahead.
+
+DOUG: That would be kind of cool. This is a little promo on pissing people off, so we might as well.
+
+NICK: Exactly. Anyway, for the majority of you out there, and everyone we spoke to here, there's overwhelming support for the Brads of Vellum. They do fantastic stuff. The best formatting software in the world.
+
+DOUG: The galaxy.
+
+## Thank you to our Patreon supporters
+
+NICK: We've also got some great new Patreons in. Thank you so much, Meredith and Julie, for joining our Patreon. If you're not on the Patreon, you get great bonus stuff every week, loads and loads of content, and we're putting more and more in there. With every guest we have on for the main shows, we do an extra bit, and it goes in the Patreon. For you folks, we always try to dig down a little deeper with a good question. So check it out if you feel you get value from the guests on the show. I know you don't get value from us, but you get value from the guests. We've got some great guests coming up, so stay tuned.
+
+## Joe and Suze Solari on running Author Nation
+
+NICK: Joe, thank you so much for joining us. We're two days in now, and it's been pretty damn slick from our side of the fence. How's it been for you? You still have hair?
+
+JOE: Not much, but I still have…
+
+DOUG: It's fairly equally distributed across your head.
+
+NICK: It's not getting ripped out in shreds and you're still smiling, so that's a good sign.
+
+JOE: This will be our third year doing this. If anything, what we have happening is self-inflicted, because we keep improving stuff, right? It's like, okay, we'll just add this, and then you realise, why did we add these six things? They all made sense, but this close it's like, my God, we have so many new things, like the portal and a variety of things that we felt would make the experience better. But generally speaking, the smoothness of how things run, and getting people comfortable with the whole experience, has gone great. I'm really happy with this year's outcome. And the weirdest thing of all is probably that for most of our team, except for the small fires that pop up, we're thinking about next year. We're thinking about 2027, really.
+
+DOUG: That's awesome.
+
+SUZE: We've been planning 2027, not just thinking about it.
+
+DOUG: And thankfully we have Suze here to jump in and keep him in line. We've already seen your handwritten schedule for him.
+
+SUZE: I wanted to put it in the calendar, but he's like, "No, we've got to do it on paper," which is usually the opposite of him.
+
+DOUG: We've talked to a lot of people here, a lot of new authors who've come in. A couple of them look like little deer in the headlights, but they all seem excited, because there's so much energy about "Ooh, what am I going to do when I get home?" Have you heard any of the good stuff from some of these new people, any comments you've been getting?
+
+SUZE: I would say I'm overwhelmed with how many people keep grabbing me to thank me. They say, "I just want to tell you how amazing this whole week has been," or "Just seeing this one programme this morning made the whole week. The investment was totally worth it just for that one presentation." That's what really gets us when we're getting frustrated about being event planners and asking why we're doing this. When you have those experiences, it all becomes so worth it, and you know that's the purpose. We know our purpose. It's to bring these people together. This is author camp. We see our old friends, it's so much fun, everybody has a great time and you don't want it to end. But you do, because you can't talk any more. You lose an octave, you lose all your vocabulary. Last year it was hilarious. We were on the plane getting ready to take off, I took out my phone to text something, and I didn't remember who or what. I don't think I even knew how to text.
+
+JOE: The other thing I would say to your question, Doug, is that there are two things I think were really big. You're probably the best example of the first one: people like you who love this show going to other events and saying, "What you're looking for, you'll find at Author Nation." So we have a lot of word-of-mouth people who come from other shows and get what we're doing here around entrepreneurship and owning your customer base. And the second is that we've got really good at marketing to find those people and show them that we have so much to offer, but let us show you the things you specifically need to know. Let's tailor the message to where you're at and help you see that if you go to these three sessions, you're going to level up. Don't worry about the other ninety-seven. And that's usually what makes a show like this for somebody. It's "That's the session I didn't know I needed to see."
+
+NICK: So for you, 2027 starts now, right? Hopefully you'll have a breather afterwards. But you get a lot of data, and I know you guys. You know who's here that's new, not published, recently published and experienced. So you get a kind of ratio. Do you look at those numbers and apply them to the speakers you get and the kind of messages they bring to these sessions?
+
+JOE: Yeah, that's a pretty cool system we've built. It started years ago with work that [unclear] did when she was programming manager, building the system to capture that data so we can go back and see our demographics. We're over fourteen hundred tickets sold this year. We know that forty per cent of the people have never come to our event before, and across the new and old groups it's the same curve: the percentage of authors who haven't published, those who have published but aren't profitable, those who are profitable, and all the different layers. Looking at that, we can get really targeted: these are the sessions we need for these people. Some things are across the board. We were very heavy on craft this year, and I think it really resonated with people. No matter where I'm at, I'm going to get better.
+
+NICK: For sure.
+
+JOE: And that's the sign of a consummate professional. I may be a PGA pro golfer, but I'm going to get my putting coach, because if I can shave two strokes, that's a million dollars. That's when you really understand professionalism in an industry like this. You may have good enough craft today for your existing customers, but are you keeping that saw sharpened going forward?
+
+DOUG: We've all seen a lot of change in the industry this year, and it's nice to be able to get together. I love that you said this is author camp. I think that's beautiful. We all kind of hang out. Maybe we'll do s'mores later on. But the truth is we do hang out and talk, and some of us who have figured out how to overcome one obstacle are able to share that. One, you see your old friends, but also you can say, "Hey, I'm having this problem," and someone else comes along and helps. Some of the new authors who come in here and start talking are finding more seasoned authors, and by that I mean old, like Nick, who are willing to share, help and lift people up. I think that's one of the great things you offer here.
+
+JOE: To piggyback on that, I think that's something we've all at some point, whether at this show or similar shows, really connected to, because somebody understands what you're dealing with. Not that they necessarily have the answer, but it's "Okay, we're facing the same problem and we'll figure it out." At a very minimum, it's a sanity check that yes, we are crazy for doing this, and we are going to continue to do it.
+
+NICK: The other thing I think is really important, and it gets covered in so many presentations at this event, is that it's not just the level of the author, which we tend to think of by sales or number of books, but their trajectory. We were just chatting with Jamie Albright a little bit ago. She had a fantastic career that got sidelined by personal issues, and now she's revamping again. Her trajectory is unlike anyone else's. You can have fourteen hundred people here with fourteen hundred slightly different trajectories, right? So having something for all of them is tricky, and it feels like you've covered it.
+
+JOE: I think Jamie's a great example of somebody who is genuine and honest about what's really going on in her career. That isn't unique. Most author careers are exactly that. And the thing we're trying to stamp out is "Oh, I've got the recipe, and it's going to get you seven figures in seven easy steps." That does not…
+
+DOUG: Well, we had a course for that we were going to sell at this show. Dang it, now we've got to stop.
+
+JOE: That's right, there's a QR code. It's on my gold tooth. Just zoom in.
+
+JOE: I think that's part of this. I've had a fair amount of criticism that I'm not very motivational when I talk about how hard it is. But this is one of the most difficult industries on the planet, and people who are committed to it won't be stopped by that. What we do need to do is support them and say, "Yes, you're trying to summit Everest. There are lots of dead bodies on the side of that mountain. If you want to go up and come back down, these are some of the things you have to do." And sometimes it means not summiting this year.
+
+NICK: Yeah. Knowing when to turn back.
+
+SUZE: We have this funny one between us. We read a review from the first show that said, "Why don't you get a new head guy? The guy up on stage just talks about business, and I want to be inspired." So sometimes I just say, "Hey, let's get a new head guy."
+
+DOUG: No, I think you keep the head guy. He's all right.
+
+NICK: We like our head guy. One of the things we talk about a lot on the podcast is that this is a business. If you want to write books because you just love writing books, go for it. It's a lovely, beautiful thing to do. But if you want to sell those books and make a career out of them, it is a business, and there are some things you need to pay attention to. And again, you've got the mixture here. You've got some people up there talking rah-rah, mindfulness and creativity, and then you've got the people saying business, business, business. Mary Stone is a friend of all of ours and absolutely wonderful. The poor lady lost her notes last night and rebuilt the whole thing. She was shaking like a leaf. I think we can all safely say she's not the most polished speaker, but it was almost great that she lost her notes, because she spoke from her heart. One of the things that really resonated was when she said, "Everything you're going to hear in my talk and everybody else's talk is a guideline and a way to do it. There are plenty of examples of other ways to do it, but here is a way that can work for you." I think that's a piece of magic right there. There are always many ways to scale the mountain, but you have to actually take action and do the tasks.
+
+DOUG: To write a book, you've got to write a book. We've kept you, and you've got a lot to do. This will be coming out after the event, so for anybody listening who didn't get a chance to go, will you have 2027 already up and going next week when this podcast comes out? Check out Author Nation.
+
+JOE: Yes, there are a couple of things. We'll still have our 2026 digital ticket and after-party, where you can get the recordings from this year and participate in the first quarter of 2027 with our Zoom calls and our digital experience. And then the 2027 ticket will be rolled out.
+
+NICK: Well, you've got to go, because you're on stage in about ten minutes. Thank you both so much for spending the time with us, and thanks for the event you've put on. We're loving it.
+
+SUZE: Thank you guys for being here, showing up and being so much fun to listen to, and such an inspiring couple of head guys.
+
+JOE: And maybe you'll eventually get some reasonable sponsors.
+
+NICK: And from everyone at Vellum, we're saying thank you very much. See you next week.
+
+JOE: Thanks, guys.
+
+## A word from our sponsor, Booksflyer
+
+BOOKSFLYER: Booksflyer changed the way I approach my Amazon ads. Instead of fretting over my ads every day, I check in once a week, confident that nothing has gone crazy and that I haven't missed out on a chance to up the spend on ads that are delivering a positive ROI. Booksflyer handled it. Total game changer, with outstanding value and amazing customer service. Check it out for yourself at Booksflyer.com.
+
+## Ricardo Fayet on GEO and why conferences matter
+
+NICK: This is going to be a great chat with Ricardo Fayet, co-founder of Reedsy. He's a non-fiction author and a regular presenter at conferences like NINC, Author Nation, InkersCon and the Self Publishing Show Live. So let's chat with Ricardo.
+
+DOUG: How are you today?
+
+RICARDO: Good, I appreciate it.
+
+DOUG: Yeah, you stole my tiara.
+
+RICARDO: I did. I don't know if it looks better on me than on you.
+
+DOUG: I think it probably does look better on you.
+
+NICK: I was going to say it doesn't take much to make it look better.
+
+DOUG: So here at Author Nation, we were hoping your wife was going to be with you, but she went to the spa instead, which makes sense.
+
+RICARDO: Yeah, I mean, she loves you guys, don't get me wrong, but she does love the spa.
+
+DOUG: She loves us in small doses. And I think she earned the spa trip, because she did her first presentation here.
+
+RICARDO: Exactly. It was her first solo presentation, so she rewarded herself with two hours of spa.
+
+NICK: Well deserved. It's a long trip to come over from Spain to do these things. You do a lot of them, I know.
+
+RICARDO: I think for Sara it's the first time.
+
+NICK: Talk a little bit about what you get out of coming to these events.
+
+RICARDO: I think it's the face-to-face meetings with people. That's the best way to build connections. For us the first day is really cool, because we get to talk to a lot of people. We had more than five hundred people coming by our booth. We bought all of them drinks. So if you're thinking about the cost per acquisition of a customer, fifteen bucks per customer, it's probably not the best, with the cost of drinks in Vegas.
+
+DOUG: And I think I had three of those drinks, so I guess that means forty-five bucks just for me.
+
+RICARDO: And we'd already acquired you before, so…
+
+DOUG: It's kind of like when I take my wife out, right? It's the same thing.
+
+NICK: Just like Doug. Well, good analogy. And Doug's divorce proceedings start next week, you'll be interested to know.
+
+DOUG: She's standing right here. So, the face-to-face. And you're always up for doing a presentation. You present it again and update it every time, talking about GEO. Touch on that a little bit, because it's a really good talk.
+
+RICARDO: Thank you. It's one of my favourite topics right now, because I think it's where book discovery is going in the future. All of us are using our AI apps, ChatGPT, Claude, Gemini and so on, more and more in our daily lives, whether it's to book a spa in Vegas, look for restaurants nearby or find divorce attorneys.
+
+NICK: Or books.
+
+RICARDO: Or books, yes. And that's what GEO is about. It's generative engine optimisation. Basically, how can we optimise our website, our retailer pages and our books in general so that they show up in those generative engines when readers search for books in our genre?
+
+DOUG: That's really one of the great things about this conference, and a lot of conferences. For some of us, like Nick and me, and you, we've been in the business for a while, and this is something new. There's never a point where you can't learn anything else. Honestly, your talk on GEO, which I've listened to a couple of times, is so helpful, because it's not something I was thinking about or thought I needed to think about. Now that you've shared it with us, I'm constantly thinking, okay, how am I going to do this for the next book so that ChatGPT or Google Gemini finds me? So for a lot of authors out there who think, "I've been doing this for a while, I'm doing really well, I don't really need to go to Author Nation or NINC"…
+
+RICARDO: I mean, you can find information like this online. There are blog posts on GEO, there are podcasts for authors you can listen to, or you can learn [unclear]. But I was just talking to someone who said, "I couldn't attend this session, but it's recorded, so I'll watch it afterwards." I asked them how many times they had watched a recording of a conference session. They said zero. And that's the thing. We know these things are recorded and all this content is available on the internet, but we rarely look at it. Whereas when you're at a physical conference, you go into the room, you're present and paying attention, and maybe you learn about GEO for the first time. That's why we go to conferences.
+
+DOUG: I agree. We actually had this conversation a few minutes ago with somebody else. We could watch the videos, but honestly, I've probably watched one in the ten years I've been coming to 20Books and Author Nation. I have every intention of doing it, but then we get busy. It's so much better to be able to sit there and hear it. On top of that, as soon as you're done, I can come up and talk to you. If I have a question, that's something you can't get from a YouTube video. I can leave a comment, but I may not get an answer right away. At the end of Ricardo's talk, I can walk up and say, "I've got a question," and you're going to answer it or move me out into the hall.
+
+RICARDO: It depends who's asking the question.
+
+NICK: You've given that talk a couple of times now, but it evolves, and you really pay attention to what's moving. What really comes across is how much interest you have in the subject. You're not just finding something to present. Each time we listen to it, it grows: "This is new," and "I'm not doing that any more, because I found this."
+
+RICARDO: Yeah. SEO has been our bread and butter at Reedsy for a long time. It's been our main acquisition channel. If you search Google for "how to write a book", "how to self-publish a book" or "self-publishing companies", something from Reedsy usually comes up, if not at number one then on page one. That was a really big acquisition strategy for us. Now, with the way search is changing, with Google AI Overviews and all that, we, like a bunch of other brands that relied on SEO, have taken a massive hit in traffic. At Reedsy, we've lost fifty per cent of our traffic over the past two or three years. And that's not a lot compared to many publishers. I think news publishers' organic traffic has gone down by seventy per cent or more.
+
+RICARDO: But at the same time, readers, authors and consumers are finding brands through ChatGPT and AI search. And by the time they find you, they're a lot more qualified. They go to ChatGPT and say, "I need an editor for my book." "Okay, what kind of editor are you looking for?" So you talk with ChatGPT: "This is what I've done with my book." "Okay, I think you need a developmental editor. Do you want me to make some recommendations?" "Sure." "I recommend these three profiles. They're all on Reedsy." "Should I contact them through Reedsy or directly?" "If you contact them through Reedsy, you have project protection behind you, and Reedsy handles all the communication, payment and so on, so it's safer." By the time that author comes to us, they go to our page and sign up immediately. So our conversion rate from places like ChatGPT and Claude is way, way higher. We've lost a ton of traffic, but there are new traffic sources coming that are much more interesting for us. We've had to rethink our whole strategy, invest in GEO and learn how to make sure ChatGPT, Gemini and the rest recommend us. And since I'm already doing that for Reedsy, in my spare time I also do it on behalf of authors: if I'm an author with books out there, how do I make sure my books also surface in AI search engines? I can use my own books as case studies. The first few times I tried, my books did not show up. But I quickly corrected that, and now I can use them as a case study.
+
+NICK: Brilliant, brilliant.
+
+DOUG: Ricardo, you bring a lot to these conferences, as a personality and as someone who brings great information, and you do a lot of different ones. How much do you take away? Do you go home with a list of things that are moving in the business, or things you learned?
+
+RICARDO: I always go home with inspiration, I think, and new contacts. One part of these conferences that's really important to us vendors, or at least to me, is meeting not only authors but also other players in the industry. Talking to Damon from BookFunnel, to Dan from Draft2Digital, to all these new companies that are coming up.
+
+NICK: That sounds like a drinking night right there. That's all I'm thinking. Dan and Damon and Ricardo all at the bar. You weren't explaining the setting for these conversations. I was just visualising. I'm sorry.
+
+RICARDO: That's pretty correct. That's one hundred per cent right. But you learn what they're working on. We all face more or less the same challenges as companies working in the publishing industry. We all have to deal with authors, you know? That's why we drink our sorrows together.
+
+NICK: We're all divas.
+
+DOUG: Ricardo, thank you so much. Thanks for all the input you bring to these events, and safe travels.
+
+RICARDO: Thank you. Thanks for doing this.
+
+## Jamie Albright on careers, comebacks and her new book
+
+NICK: Jamie Albright, one half of the Wish I'd Known podcast. Our lovely friend Sara Rosett isn't with us, because Sara's too stuck up for us.
+
+JAMIE: Yeah, she's fancy. She's at high tea.
+
+NICK: But we've got you, and it's lovely to see you at Author Nation. How's the event been for you?
+
+JAMIE: It's been really, really great. I'm emceeing in the event centre, so I've got to hear some really fantastic talks.
+
+DOUG: Anything you can take away so far?
+
+JAMIE: Eloisa James. Pretty much everything she says. I'm just lapping it up with a spoon. And yesterday, something really interesting: Alex from Shelf Life was talking about getting reach, getting your book seen and becoming a bestseller, all the things. But he was talking about seeding your book. Depending on how much success you want, there's a certain number of books you need to seed into people's hands, and they've come up with a number anywhere from a thousand to twenty thousand books. It's a big number. But you can pick something along that spectrum and then start working your way towards it. For me that was pretty important, because my new book has done well, but I want it to do better. I want more people to see it. I've sold about two thousand copies, and I feel like ten thousand copies would be a good number. So now I just have to figure out how to get eight thousand more copies into people's hands.
+
+DOUG: No big deal.
+
+NICK: Jamie, it's always fascinating talking to you, because you've had a career that's been quite the roller coaster with all the things you've been through. And to get back on the pony again, you really took a leap with the book you put out. I know it's incredibly precious to you. It's based on the story of your sister, and I think the way you chose to write and present that story is brilliant. Talk a little bit about having had the success you had, the time away, then coming back and switching. I say a roller coaster, and it truly is one.
+
+JAMIE: I did have success early and consistently until 2021. I started seeing a little bit of a dip then, but I think everybody did. Then my sister got sick in 2022. By March of 2022 I was not writing any more, and from May I was taking care of her for the next six months, until she passed away. And then I was out for the count for a while. My family's very close. I have four sisters, and I'm the oldest. Along with that, my career started going away. My income started going away. I wasn't writing. I lost my identity. I was the oldest of five sisters, and now I'm not. Our group text went from five people to four people, and my career was gone. So I was asking myself, what do I do? I just could not write, and I really beat myself up about it.
+
+JAMIE: What I want to tell people, because of what's happening in the industry now, where you're doing everything you used to do and it's not working any more, is that it happened to me three years ago. I would tell people, "I'm doing all the stuff, but nothing's working," and they would say, "Well, you just need to put out more books." Well, I couldn't put out any books. I beat myself up a lot. I was not nice to myself, and I pretty much thought my career was over. What I want to say to people, because a lot of people are experiencing that now, is that your career's not over. Be kind to yourself and do the things you know to do, and at some point it's going to turn around.
+
+JAMIE: I knew I wanted to write this story, but I didn't know how. I didn't know if I should do a memoir. And it came to me to write it as a fictional story, inspired by the last few months of her life, by her family, and by what our family went through.
+
+NICK: That's brilliant. A really good friend of mine, who I respect a ton, like you, said to me last night, "We've seen this before." One thing this author business has never been is stable. Stability is an illusion that lasts for a short period before something else shifts, changes or evolves. And the two things you have to do are ride it out, number one, and adapt, number two. You've got to recognise what you need to change, recognise what you can't change, and sometimes you just need to wait.
+
+JAMIE: And I'm going to say the dirty word: job. I really resisted getting a job during that time. Not going back to anything corporate, not that I was ever corporate anything, but I resisted because it felt like the final straw. If I got a job, then I had really failed. And what I know now is that my books are doing better. I'm making money now. Not like I used to, but I am making money, and I want that money going back into my books. I want new covers for some of my books, and I want some audio done. So I'm driving Spark for Walmart, y'all. And I kind of love it, because it takes the pressure off. I can write without feeling like every word I put on the page has to have some sort of financial return. Elizabeth Gilbert talks about this in *Big Magic*. That is a lot of pressure to put on your art, and I never really understood that until recently. It is a lot of pressure, and it wears you down. I'm not saying everybody needs to get a job. I'm just saying we need to be a little more broad-minded when things turn upside down and think about other things we can do to keep doing this. Because if we don't, we're going to end up wearing ourselves out and burning ourselves out.
+
+DOUG: It's interesting. I've been coming since it was 20Books, and now Author Nation, and there are a lot of people who used to be here who, like you said, dropped off. Things got hard and they've gone elsewhere. But I've also talked to some people who have taken breaks like you did and are now trying to get back. This kind of environment reminds you that these things are possible. We talk to you regularly, but hearing someone else who's had the same struggle is one of the things I like about this convention. It's a great opportunity to get together and hear from people who struggle as well as people who succeed, because then you know these things are possible to achieve.
+
+JAMIE: You know, I would have loved to have the big old comeback story, where she puts the book out and hits the top one hundred. Of course that was the dream. And y'all, I put the book out and it barely got to ten thousand. I'd changed genres, gone wide, and I'm a KU author. That was humbling. And I'm an oversharer, so of course I had to tell everybody that's what happened. But I think that's important. It wasn't the comeback I wanted, but it's still a comeback. I'm still writing. I've got a book out that I'm super proud of, that people are reading and really loving. The reviews are better than anything I've ever had, and because it's so personal, that means so much more to me. So a comeback doesn't necessarily mean you're going to knock it out of the park. A comeback means you get back up. That's what it is. You get kicked in the balls and you get back up, and that's all I know how to do. Or you walk away, and either option is okay. But if you're going to stay in it, at this point you've got to be willing to be flexible and not be so hard on yourself. I think we're all super hard on ourselves, and it's not fair to us.
+
+DOUG: That's very true, and it's hard not to be, especially as independent business owners. We're relying on ourselves to do this stuff, so it is tricky.
+
+JAMIE: Right. And if I were the sole breadwinner, like some people, that would be super hard, and I have a lot of sympathy for that. I've never had to do that, so my situation is different, and I realise that. But I also think creativity has to spring from a place of hope and joy, and it's hard to have those things when you're counting your pennies and your sales and you're down on yourself all the time.
+
+DOUG: It's a lot of pressure on all of us.
+
+NICK: Well, it's brilliant to see you. One of the wonderful things about Author Nation is that there are a lot of newer authors here, but also a lot of experienced authors like yourself who bring a lot of great information to the table. In these common areas we get to chat with the vendors and also with each other. There are groups of conversations going on everywhere, and I've seen you talking with lots of people over the last couple of days.
+
+JAMIE: Chatty girl.
+
+NICK: Thank you so much for joining us, Jamie.
+
+JAMIE: Thanks for having me.
+
+## A word from our sponsor, Booksflyer
+
+BOOKSFLYER: Booksflyer is an advertising tool designed to optimise bids in Amazon advertising. The system helps you make sure the ads pay for themselves. By allowing Booksflyer to safely scale up your ads, you stay in complete control while freeing up time to focus on other areas of your business. With quality customer service and continuous tool improvement, Booksflyer makes Amazon ads easy to manage for every author. Check it out at Booksflyer.com and take advantage of the free trial today.
+
+## Sara Usera of Booksflyer on Amazon ads
+
+NICK: Sara from Booksflyer, a previous guest on the show. Thank you so much for joining us. How are you doing?
+
+SARA: Thank you. Brilliant.
+
+NICK: Congratulations. Since you were on the show, you've become a married lady, to some guy. Some French-Spanish kind of dude named Ricardo.
+
+SARA: That's right.
+
+DOUG: He was wearing my tiara earlier, and he made it look sexy.
+
+SARA: I know. Everyone looks good in a tiara.
+
+DOUG: I'm the exception to that.
+
+SARA: He's too afraid to do it. I think he's afraid he's going to be outgunned.
+
+DOUG: So you've been to a lot of these, but this is the first major event where you've had Booksflyer represented on vendor day. How did that go for you?
+
+SARA: It went pretty well. I think a lot of people were looking forward to getting their ads managed somehow. In the end the tool mostly helps with self-managing, but people were very interested in that. I was glad I wasn't alone at my table with no one coming over. Quite a few people came.
+
+DOUG: Every time I looked over there, you were chatting with somebody. I sent a couple of people your way, because people were talking and I was like, "I know what Booksflyer is. It's awesome, you need to go check it out."
+
+NICK: I'm a user. I'm addicted to it. My wife Cheryl, who helps me with the Amazon stuff, and I are solidly addicted. We're trying to get that vein up so we can pump some Booksflyer in. It's a brilliant tool that we've used for a couple of years now, and your support with it is fantastic. You also got to do a talk here. How was that? Ricardo does these all the time.
+
+SARA: Yeah, he sets the bar so high. I went to watch him, and right after I was like, "I need to practise my presentation." But it turned out pretty well. I was massively jet-lagged, so I was a bit scared, but honestly it went well. It's what I do.
+
+DOUG: Yes, you know your Amazon ads. Get up there and geek out. Is there anything new you can share with us about Amazon ads, or anything you've picked up here? It's a forever-moving target. We want the details. How do we get these targeted ads?
+
+SARA: There are a couple of things. The DSP, for one. I've been testing it throughout the summer, and honestly I'm not yet seeing decent enough results to say people should use it. I know access has opened up a bit more, but there are still some rough things on Amazon's end, and it's very tough to get proper, fast support when things happen. So that's one I don't think I'm going to do any time soon. And the other one is audio.
+
+DOUG: That came out just before Author Nation.
+
+SARA: Yeah, but they still won't include the Kindle Plus listens, right? So if it's only conversions, purchases of the audiobooks, I don't think you're going to get anywhere near the return you should be getting.
+
+DOUG: The Audible ads, right? They're going to show up on Audible.
+
+SARA: You set them up in the Amazon dashboard now. If you have the audiobooks in there as products, they will show up.
+
+DOUG: It's been impossible to really advertise audiobooks.
+
+SARA: Potentially it could be great. I think it could be a very good move. It's just that it's always an incomplete move. If you make the move, you might as well include the Kindle Plus listens. But anyway.
+
+DOUG: I think they're doing some things, and honestly it's better than nothing, for sure. It's like getting to go into a new room, but the lights are off.
+
+SARA: Exactly.
+
+DOUG: Isn't that advertising? We're basically feeling around to find a target and what's working and what's not. Things are changing lately, so I think this will be a good little boost.
+
+NICK: On the flip side, as I said to Ricardo, you bring so much to these conferences when you come and talk and have your booths. What do you take away from them?
+
+SARA: I take away what people like and don't like. In the end it's very nice to talk to people directly and see what their worries are and what they have in mind, and how everything works when you're working together with people, rather than sitting in your own house not properly seeing or talking to anyone. You get updates when you're talking: this new thing happened, or this other new thing is going to happen. You don't get to see that as fast when you're on your own laptop at your own place.
+
+NICK: And you get much more complete conversations. Every vendor we've asked what they get from this says it's the face time and the chat. You get to ask the follow-up question. Email is so impersonal. It doesn't matter how personal you try to make emails, they're impersonal, and it's hard to put everything in there and have a real conversation. If you need to know whether it's A or B, you get an answer. But when you need a contextual conversation about something, there's nothing like being face to face.
+
+SARA: And people may be more willing to talk a bit more about things in person than by email.
+
+DOUG: I was actually talking last night after dinner with our friends from Draft2Digital, and that was one of the things they commented on. A lot of the time authors are scared or intimidated to reach out, because they feel like it's maybe something they're supposed to know. This face-to-face time allows them to feel more comfortable. It's easy for me to say, "Hey Sara, can we talk about Amazon ads a little bit?" Like Nick said, email is kind of impersonal and you're always worried you're going to intrude, but somehow being here gives you the opportunity.
+
+SARA: My opening line to most questions is "This might be a silly question, but…"
+
+NICK: Well, it's great to see you here. Thanks for making the trip over and joining us on the show.
+
+SARA: Thank you so much for having me.
+
+## Wrap-up and takeaways from Author Nation
+
+NICK: A big thank you to Joe and Suze for putting on this event and joining us, and thanks to everyone else for joining us for a chat on the show this week. What are your takeaways? What do you think?
+
+DOUG: I'm so sleepy. I just want to sleep, and maybe some protein, something to keep me going. But really, it's been so good. This is one of my favourite weeks. It is a lot. We've been going non-stop, talking with people from Amazon, talking to readers, and so many listeners who were here came up and said hi and wore our buttons around. That's been really fun, having people come up and say, "Hi, I love listening to you." That's really cool.
+
+DOUG: There are a lot of takeaways. One of the big things is what people are doing with AI, not for writing but for their business, for automating things and making things easier. I'm looking at these as ways that can make me write more. If I can let Claude or ChatGPT analyse my ads and it does a great job, that's probably a good nine hours of my [unclear] that I can spend writing instead. Honestly, that's really all I want to do. We had some great craft sessions too. I kept sending Nick over to them, and I think he got offended by it.
+
+NICK: Mary lost her PowerPoint presentation the night before. She was up all night rebuilding it, and she was so nervous about doing the talk anyway. And it was one of the best talks. You get someone up on stage who's really uncomfortable being on stage, but they have so much great content, and she was so honest in the way she delivered it.
+
+DOUG: That's one of the real beauties of this conference. You and I have been to a couple of other writers' or readers' conferences where there are a lot more trad people, but the indie world is so great about being up front and very transparent. Sorry, words are not coming out as well after four days of this.
+
+NICK: Someone give him a dictionary. Here are some words you can learn. Learn one of these.
+
+DOUG: But it's great, that whole transparency. We've talked to people about how they're doing Facebook ads, and both of us, on different occasions, have pulled people aside and dug in deep into what they're doing, or what other people are doing with AI. It's been great, because you have this collective of minds, people who are pretty smart. Smarter than us, that's for sure, which isn't hard, it's a low bar, but still, we've had some really good sidebar group conversations.
+
+NICK: One of the things we were chatting about this morning off air is that it's a big facility here. It's huge. The rooms are big and there are a lot of people here, but it never feels [unclear].
+
+DOUG: We're getting our steps in.
+
+NICK: But it's not crammed and it's not too tight. There are tons of little seating areas all around the place, right in the centre of everything. So if you want to chat with a group of five or six people, you find an open table and go chat with them. If you want a private conversation with somebody, there are tables off to the side. And with the vendors, they do a vendor day on Tuesday when everybody's here, and then it thins down to the core vendors, who stay and keep their booths open all week. So there's plenty of time to go chat with people like BookFunnel and Draft2Digital, even Amazon. I've had a lot of face time, and I don't think a lot of newer authors especially realise the importance of getting to know your vendors.
+
+DOUG: Because if you have a problem… We've had guests on here before, friends of ours, and recently somebody tried to clone one of them on Amazon, and Amazon banned the wrong account. Because she's had that face time and knows some of these Amazon people from coming to these things, she was able to find somebody very quickly and get it back up in about three hours. It's kind of impressive.
+
+NICK: Yeah, credit to Amazon, actually. They're the big elephant in the room a lot of the time, and more and more they're having a presence at these events, putting their people up front and being very open and willing to discuss things. ACX and [unclear] Amazon were here, especially with the big Kindle Plus stuff that's going on now, and they've been very accessible every day at the show to talk about that with folks. So it's been great.
+
+DOUG: I do love the show. I'm always so tired when it's done. I think this is probably the most exhausting show.
+
+NICK: Vegas is exhausting, and it's not really my cup of tea, but we did have a lot of fun. We had lots of opportunity to hang out together, which is always brilliant.
+
+DOUG: We started the week off with Nick's birthday. It was a week ago, but we've got to wish him a happy birthday. We got to go see Metallica, so that was awesome. We're happy to be here. Thank you all, and again, if you enjoy the show, please go over to patreon.com/thetwoauthorspodcast. It's three dollars.
+
+NICK: Three dollars is nothing. If I'd gambled, I probably would have dropped three dollars.
+
+DOUG: It could have fallen out of your pocket in the lift on the way down. That's probably about one tenth of the hot dog I bought downstairs. So throw in about ten more of you guys to support us, and we can both have a hot dog.
+
+NICK: There we go. Brilliant. Support us on Patreon, and support Vellum.
+
+DOUG: Send them an email and say, "Hey, I love Vellum. Thank you." Let's overload them with thank-yous instead of the hate a small number of people have been throwing their way, because they're good people. All right, until next time, be cool to each other.
+
+NICK: Fair winds and following seas.
+
+ANNOUNCER: You've been listening to The Two Authors' Podcast with Nicholas Harvey and Douglas Pratt. Subscribe on your favourite platform for new shows coming every week.

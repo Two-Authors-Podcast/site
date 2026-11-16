@@ -1,0 +1,11 @@
+{
+  "speakers": {
+    "JOE": ["Joe Solari", true],
+    "SUZE": ["Suze Solari", true],
+    "RICARDO": ["Ricardo Fayet", true],
+    "JAMIE": ["Jamie Albright", true],
+    "SARA": ["Sara Usera", true],
+    "BOOKSFLYER": ["Sponsor", false]
+  },
+  "guest_bio_html": "<p>Recorded live at the Author Nation conference in Las Vegas. Joe and Suze Solari run Author Nation, the annual conference for indie authors focused on craft and the business of writing. Ricardo Fayet is a co-founder of Reedsy, the marketplace connecting authors with editors, designers and marketers, and the author of books on book marketing. Jamie Albright is a romance author and co-host of the Wish I'd Known podcast for writers. Sara Usera works with Booksflyer, the tool that optimises bids for authors' Amazon ads.</p>"
+}
