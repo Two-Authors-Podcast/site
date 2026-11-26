@@ -1,0 +1,11 @@
+{
+  "speakers": {
+    "JJ": ["JJ Knight", true],
+    "FRANKLIN": ["Franklin Horton", true],
+    "CHERYL": ["Cheryl Bradshaw", true],
+    "ALEX": ["Alex Sigmore", true],
+    "AUTHORNATION": ["Sponsor", false],
+    "DRAFT2DIGITAL": ["Sponsor", false]
+  },
+  "guest_bio_html": "<p>Four returning guests and friends of the show each bring a Two Authors' Question, and a shared theme emerges: diversifying. JJ Knight, bestselling author of the Pickleverse romantic comedies, explains how her Patreon replaced her ARC team, beta readers and newsletter. Franklin Horton, author of post-apocalyptic survival thrillers, talks about in-person survival shows and a merchandise line that now outsells his books at events. Cheryl Bradshaw, USA Today bestselling mystery and thriller author, discusses rapid releasing a run of horror novellas between her novels. Alex Sigmore, author of the Emily Slate FBI mystery thrillers, asks whether any of us has an exit plan.</p>"
+}
