@@ -1,0 +1,489 @@
+## Cold open
+
+CINDY: You never know until you try, Nick.
+
+NICK: Yeah, someone said that to me once in a Thailand prison, and I don't believe him.
+
+ANNOUNCER: Welcome to The Two Authors' Podcast, an entertaining chat show hosted by bestselling mystery and thriller authors Douglas Pratt and Nicholas Harvey, in lively, humorous and informative conversation with distinguished guests who share their thoughts and experience about forging a successful author career.
+
+## Welcome, and the Brads at Author Nation
+
+DOUG: Welcome to this week's show, brought to you as always by Vellum, the best formatting solution in the whole wide world. And guess what, Nick?
+
+NICK: Guess what?
+
+DOUG: We got to talk with the Brads a couple of weeks ago at Author Nation, as we're recording this.
+
+NICK: Yes, it'll be a month or so back by the time this airs. But it was great to see those guys.
+
+DOUG: The first thing we did was give them a hug, because some people were really nasty to them about their automation, and we talked about that. But they went ahead and released it. I don't think they said "screw all the other people", but…
+
+NICK: No, they were really diplomatic about it. They were treading on eggshells, they were really respectful of everyone's opinion, and they've released it. So the automation is there as an option. You don't have to use it.
+
+DOUG: Actually, I'm kind of excited to try it out. I haven't yet, but I'm excited to test it. And we were at Author Nation, and like you said, we've just got back. Have you caught up on any sleep yet?
+
+NICK: Oh my God, I'm trying. I came back with the lurgy, of course, like most of us leaving smoke-filled Vegas. But Author Nation was fantastic. We talk about preparing for these events and filtering what you come away with so that you have a to-do list that's manageable. Honestly, this was probably one of the toughest conferences to come back from and filter that list, because there was so much stuff, and some really good stuff in there. If you haven't done Author Nation, I think it's very valuable to almost anybody in this business, because you get to talk to every vendor you could possibly want to.
+
+DOUG: You could see us. We were there. All you had to do was come around. And maybe next year we'll be up on stage doing something.
+
+NICK: We were on a panel this year. Maybe we'll do another panel, maybe a presentation. We'll see.
+
+DOUG: Talks are in the works.
+
+## Thank you to our Patreon supporters
+
+NICK: A big thank you to all our Patreon supporters out there. If you get any value from the show, make sure you check us out at patreon.com/thetwoauthorspodcast. We have extras in the free tier, and it's only three dollars a month. It's not much. It's well worth it.
+
+DOUG: Just listening to Nick's voice for three dollars a month is well worth it.
+
+NICK: Said no one ever.
+
+DOUG: And to follow up on Author Nation, we have a great guest today. We have Cindy Gunderson, who you and I both chatted with a lot at Author Nation, because she is way smarter than we are. So I'm excited to chat with her. But first we have a Two Authors' Question from our recent guest, Oriana Leckert of Kickstarter.
+
+## The Two Authors' Question from Oriana Leckert
+
+NICK: Oriana of Kickstarter, thank you once again for sticking around. You have a Two Authors' Question for us. What have you got?
+
+ORIANA: I do. I love this little switcheroo. I thought about going with something wacky, but I'd really just like to know: what was the last terrific book you each read?
+
+NICK: I'm reading a Doug Pratt right now, I've got to tell you. Your new one, the Jay Delp one, the Bayou.
+
+DOUG: *Body in the Bayou*.
+
+NICK: *Body in the Bayou*, that's what it's called.
+
+DOUG: But she asked you what the last good book you read was.
+
+NICK: It's good. I love the Jay Delp series. But I'm only about three chapters in, so it's unfair to say, because I haven't read it all yet. It could go really downhill.
+
+DOUG: It's not funny, but it could.
+
+NICK: Lisa Gardner, a recent guest of ours. I'm a big Frankie Elkins fan, and I just read her fourth Frankie Elkins book. It was really, really good. I enjoyed it immensely. What about you, Doug? What have you got?
+
+DOUG: I keep raving about *Dungeon Crawler Carl*. I think that series is probably one of the best series I've ever read. But I'm going to give a shout-out, because the one I just finished was our good friend Scott Urbach's *Admit Nothing*.
+
+NICK: That's next up for me.
+
+DOUG: I'd been reading it since June, because I had two books I was finishing, so I was a little slow getting it done. But I sat down this weekend and pounded through the last half of it, and it's so good. Scott's former CIA, and he writes really good spy stuff. It's really great.
+
+NICK: And your answer?
+
+ORIANA: Well, when I was in London for the Self Publishing Show, I took a little vacation afterwards. I went biking around the Cotswolds and ended up in Bath. In Bath I went to a pretty well-known indie bookstore. Darn, I don't remember what it's called. It's something like Mr B's Emporium. It was really delightful. My favourite part of an indie bookstore is the staff-recommends shelf. So I got *The Homemade God* by Rachel Joyce, whom I had never heard of. I was down to two books, and I went to the checkout and asked which one, and she said, "You've got to get *The Homemade God*. It's one of the best books." And it was fabulous. I read a lot of genre, especially for work purposes. Those are the people I'm around, and I like to read books by the authors I'm working with when I can. But *The Homemade God* is straight realism. The story opens with a venerable artist who has four adult children. He gets them all to have lunch with him and tells them he's met somebody new for the first time since their mother died. He's going to marry her, and by the way, she's twenty-five. I don't know if I should do more spoilering, but basically it's a real family melodrama, with extremely deep and believable characters, about the ways we fuck up the people we love despite all our best efforts. It's really beautiful. I gave it to my mom afterwards, and she got very mad at me because she cried a few times. Some real pathos. I just loved it.
+
+NICK: Very cool. Great title too. It happens to be Doug's nickname, Homemade God, so that's interesting.
+
+DOUG: I think that's brilliant.
+
+NICK: All right. Thanks for sticking around. We appreciate it.
+
+ORIANA: So fun.
+
+## Cindy Gunderson on how she started writing
+
+DOUG: Welcome to the show, Cindy. It's so great to have you here with us today.
+
+CINDY: I'm so glad to be here. Thanks for having me.
+
+DOUG: I'm excited to chat with you. It's always fun to chat with you. So we're just going to dive in right off the bat. One of the things we ask everybody is how you got started in writing. How long have you been published? Give us an intro.
+
+CINDY: All the basics. I've been publishing for about six years. But it's funny, because when I first started writing, I looked back over my life and realised I've actually loved writing forever. I just didn't realise it was something I could do as a career path. It literally never once occurred to me. I was like, I guess I just really love entering short story competitions, and I guess it's weird that I would rather sit and write stories with my friends than play at recess, even in elementary school. But it wasn't until about 2019 that I started writing for real. Up until then, the longest thing I'd ever written was a twenty-page paper in college. I had this idea I couldn't get out of my head, and my husband was super supportive. He said, "It's a great story. You should try writing it down and see what happens." Once I'd filled an entire notebook with notes, I thought, maybe I just have to try this. So my first trilogy was written that year, and it was perfect timing, because it was about an apocalyptic virus, right before COVID hit.
+
+NICK: Very nice.
+
+CINDY: Everyone was really in the mood.
+
+DOUG: I actually have a book half written about a virus. I was writing it at the end of 2019, and I just left it alone.
+
+CINDY: Well, I released mine. I released the first book in about September 2019. I did do the whole querying process, because I knew nothing about publishing. I searched it up and saw that was maybe what you were supposed to do. So I queried, and I actually got some really fantastic feedback that helped my writing get a lot better over the next couple of years. Then eventually I found 20Books to 50K, the group on Facebook, learned a whole bunch there, and self-published for the first time. But I published that first book in 2019, and it didn't hit until spring, and I was like, oh, dang. Honestly, I probably wouldn't have sold that many copies anyway. That first series was not fantastic. It's a great story, but it wasn't super well written.
+
+NICK: You created the pandemic by predicting it, and then didn't profit from it.
+
+CINDY: Yes. You're welcome. I'm really sorry it went down, but it had to happen.
+
+DOUG: I think A. G. Riddle has that one. He actually wrote the book *Pandemic*.
+
+NICK: And I blamed it on the Tiger King. I always assumed he was the one.
+
+CINDY: I have never watched a single minute of *Tiger King*, and I'm proud of it.
+
+DOUG: You've got to jump on board.
+
+CINDY: Oh my gosh. Nope. That, and anything with the Kardashians in it. I'm not watching a single second of it. None of it.
+
+## Cindy's viral TikTok moment
+
+DOUG: All right. So, Cindy, you had a viral TikTok moment that changed things for you. Talk about that a little bit.
+
+CINDY: Yes, I did. Anyone who's started self-publishing knows how difficult it is to market your books. I remember putting it out there, and I was so ticked, because I could see how many sales I'd had, and it wasn't even close to the number of friends I had, right?
+
+NICK: Stop picking on your friends.
+
+CINDY: I see you. Seriously, I only made seven dollars this month, and I have quite a few friends. This is really disheartening. And I realised that group of people is maybe the hardest to convince, because they know you as somebody else.
+
+NICK: And they suck. Everybody who didn't buy your book, you all suck.
+
+CINDY: Exactly. Why did you not believe in me from the beginning? Thanks, Mom.
+
+NICK: Cindy's actually really nice. She's not like us two jerk-offs who don't actually have many friends. We have acquaintances more than friends. Cindy's nice. She's got thousands of friends.
+
+CINDY: Maybe that was the problem. Maybe they were hiding. Oh my gosh, exactly. So I was working on that, trying to make any money, and really not making anything at all. But by the time I released that first trilogy, I was totally hooked, and I didn't know what to do from there. I started in dystopian sci-fi, moved to women's fiction, then moved to rom-com. I was all over the place, and looking back, I can see that was not a good strategy for building an audience or making money.
+
+NICK: Make a note, people. Make a note. There's a nugget right there for you.
+
+DOUG: Hip-hop and hockey romance don't mix. You'd think they'd be the same readership.
+
+CINDY: Why are my friends not buying all of these? Well, it's funny, because now when I market that first trilogy, I tell people there isn't a genre for it. I thought I was writing sci-fi, but I was really writing romance and women's fiction, and the only vehicle I saw for that at the time was dystopian sci-fi. Once I figured that out, it worked a lot better for me. But that was my situation. I didn't have a readership, I didn't know how to market my books, and I had no way to build an audience. So when I finally started writing something cohesive, staying in the same lane for at least a certain amount of time, I thought, all right, I've got to figure out a way to find some visibility and some sort of audience. That's what led me to TikTok and Instagram and all of those things. I started storytelling on TikTok, and that changed the trajectory of my career.
+
+CINDY: I hadn't even written my hockey series yet. I think the value in social media is testing, because you have your finger on the pulse of your readership, people who are already interested in books, and you can see what they like and what they don't. It's like concept testing. So I started telling random little pieces of stories that came into my head on TikTok, and as soon as one went viral, I slapped up a Canva cover on Kindle and said, "Hey, pre-order it here," and I hadn't even written the book yet. That's how my hockey series came to be: because I had a viral story.
+
+## Using social media for testing, not just sales
+
+DOUG: I think you said before that TikTok used to be your main sales driver, and now it's more about building connections and super fans. When did you notice that shift, and when you did, how did it change how, when or what you posted?
+
+CINDY: When I was first really active on those platforms, which I still am, just at a different level, I thought, okay, this is going to sell me books. Then I realised that maybe it would sell me books eventually, and it did, especially that viral series. It sold a lot of books. But the value was in the testing. When I realised I could use it that way, and that it didn't need to do everything at once, I could test concepts, write, and then find a way to build those super fans. That meant compartmentalising things a little. Instead of doing everything on TikTok, I realised TikTok is great for visibility, but it doesn't let me connect with fans the way I want, because people aren't finding my channel regularly. It's not pushing my content to the same people every time. Whereas with subscribers on YouTube or followers on Instagram, I'm actually getting more traction that way. So I started posting different types of content on different platforms and using each one for what it was good at.
+
+NICK: We'll ask you more about that, because it's fascinating. But to step back a little, you make videos from your character's point of view, right?
+
+CINDY: Yes, that's exactly what I was doing when it went viral. I pretended to be my character. That was something that was popular at the time, and I can't take credit for the idea. I saw a few other creators doing things like that, not just in the book space but in all the creator spaces, where they'd take on some sort of character and be really funny or philosophical or whatever and gain an audience that way. So I did two- to three-minute videos. My first viral video was, "I just found a driver's licence in the parking lot. The guy is really cute, and the address isn't too far from me. Should I go and drop it off at his house?" And that was the beginning of my hockey book. It went nuts. You can imagine: people were saying, "No, absolutely not. Do not go and drop a driver's licence off at a stranger's house." But I realised it was such a fun way to test not only whether the concept was viable but also how I should write my story. We need those hooks at the end of chapters, and I could test those hooks and see what was working really well.
+
+DOUG: That's pretty good. Nick, you write a twenty-year-old Norwegian girl, so please don't do any videos as her. I can see him: "I'm just a twenty-year-old Norwegian girl in the Caymans."
+
+CINDY: I think that would slay, actually.
+
+NICK: No. She doesn't say very much, and if she was put on camera, she'd say, "Go away, leave me alone." So that's what it would be.
+
+DOUG: Which is ironically exactly what Nick would do if you put him on camera.
+
+NICK: Most of her attitude is pretty much me anyway. Fuck off, everybody. Leave me alone.
+
+DOUG: So you're on TikTok, Instagram, YouTube, and now you've got Facebook. At this point, if you can trace a sale back to something, how do you decide what's worth your time and which one's better?
+
+CINDY: That is the question, right? People ask me that all the time.
+
+DOUG: We need to know, because we can't trace any of our sales anywhere. Nick and I are taking notes.
+
+NICK: Anything we can get would be great.
+
+CINDY: People who really love data analytics find that social media is not their friend, because they want to be able to trace everything, and the reality is that with social media you really can't. For me it came down to a bit of faith: okay, I'm going to trust that if I put out this amount of content over this amount of time, eventually there will be enough touch points that people start finding my stuff. So when I first started, I committed to doing it for one year. I said I'm going to try all these platforms, and by that I mean I was making one piece of content and repurposing it. When I first started, I didn't have the strategy of creating different content for different platforms. I said, I'm going to do this one thing and commit to posting every day for a year, and see what happens. That seems like a really lofty goal, but honestly, with social media you need that amount of time to even learn how to do it well.
+
+NICK: That's a crazy long commitment. We don't do much for a year. When Doug got married, he said, "I do, for a while, and we'll see how it goes." A year of posting shit. That is big.
+
+CINDY: I felt that was the only way to know if it was really working. I think it's the same with ads and anything we do in our author businesses. If you start something, do a month or two of it, and say, "It didn't really do anything for me," there are so many factors that could be affecting things within that month or two. To get a good idea of whether it was worth my time, I needed to see the cumulative effect.
+
+DOUG: So you're saying what Nick does, where he goes three days into it and says, "I'm not getting anything out of this"…
+
+NICK: My TikTok career, right there.
+
+CINDY: That's it.
+
+DOUG: He's a bit of a microwave guy. He likes everything right there.
+
+## A word from our sponsor, Author Nation
+
+AUTHORNATION: We both attended Author Nation in Las Vegas at the beginning of November and came away with a big to-do list, with new ways to approach marketing, craft, newsletters and so much more. With plenty of time between sessions and comfortable common areas, networking with other authors, both in our genre and across other categories, was second to none. We both signed up for 2027 before we even left Vegas. You can too, at authornation.live. Now back to the show.
+
+## Finding a content style you can keep up
+
+NICK: For me, TikTok was just too much work, too much effort, too much screen time, too much of everything. But we're going to get into how you've shown us, and some other groups we've chatted in, how that can be reduced.
+
+CINDY: Yes. It doesn't have to take that long. But anything you start is going to take much longer at the beginning, because you don't have a system set up and you don't understand how to do it well. It's so much more mental load having to come up with content and film it. If you think about when you first started your podcast, I bet it felt like a much bigger deal.
+
+NICK: No, we pretty much winged it right from the get-go.
+
+DOUG: This is as good as it gets, right here. It's about how it was.
+
+NICK: More and more people lowered their standards, so they found us more entertaining, I think.
+
+CINDY: Seriously, though, Doug, that is the strategy for social media. The people who struggle are the ones trying to make perfect content, because it just takes so much time. I think TikTok changed that trend, where all of a sudden people were looking for authenticity, not necessarily something polished. Instagram used to be, and still is in some ways, a lot more aesthetic. It needs to be all put together and cute. That was never what TikTok was, and I think that gave an opening to someone like me who wasn't willing to try to do things perfectly.
+
+CINDY: I've said this in a couple of presentations I give. When you're starting something new, sit down and think: what are the things my audience really loves? What are other creators doing in this space? And what are the things that are easy for me to do, that don't take much time and that I love doing, so I'll be motivated to do them? Then find the intersection. That's how I ended up doing storytelling, because there were a lot of creators doing viral dances and choreography and all these different things. I thought, well, this is something I can record in my car while I'm waiting in the school pickup line. It's super easy, it's something I can be consistent about, and it's a skill set I already have, because I grew up acting. If you can find that intersection, instead of trying to do something somebody else is doing well, it doesn't have to be as hard.
+
+DOUG: Okay, but take people who say, "I don't want to show my face on TV or on TikTok or anywhere." I don't know why. People should love to see my face. It's more that I tumble over the words. But for those authors who are very adamant that they don't want to be on camera, what's the one platform, or how would you tell them to approach it?
+
+CINDY: I think you could do every platform with faceless content. It's just different styles of content, and the majority of what I do now is faceless. Again, it's about your purpose on that platform. Are you trying to build super fans and a brand? Then you're probably going to want to show your face, because they're going to want to see who you are and make that connection with you. You don't have to, but it's going to help if they can see you. But if all you're trying to do is test concepts or get visibility for your books, you don't have to show your face. There are tons of options for making content where you don't. If you look at the bookish accounts on Instagram or TikTok, I'd say the majority of them don't show their faces.
+
+NICK: Do you think different platforms suit different book genres?
+
+CINDY: I'd say there are successful people in every genre, in every place on the internet. But I think romance by far does the most and the best on a lot of these social media platforms. There's just a rabid audience.
+
+DOUG: Romance people. God.
+
+CINDY: That's not to say…
+
+DOUG: Not really. We love y'all.
+
+CINDY: I get it. You just need to throw in some romantic subplots, and then you'll be good.
+
+NICK: Steamy, steamy tropical thrillers. And he slit her throat. Dang it.
+
+DOUG: They were supposed to kiss, weren't they?
+
+NICK: They were supposed to kiss. Oh dear. She's dead now.
+
+CINDY: You'd be surprised how well that would do on TikTok. Dark romance is definitely a thing on there. So you see romance all over the place, but I know a lot of successful thriller and suspense authors on there, and fantasy and sci-fi kill it on Instagram and TikTok, especially cozy and clean. So I think you can be successful anywhere you go, and I wouldn't say there's a specific platform, although there are some writing platforms online that act as a kind of social media, like Royal Road, for example, which is definitely genre-specific. But who's to say you can't start it, Doug? If you just do it every day for a year…
+
+DOUG: I do have a very solid social media plan, and that is that I'll let Ashley handle all of that.
+
+NICK: She's smart. She's going to figure it out.
+
+DOUG: Don't say that too loud. She might figure out she's too smart for me.
+
+NICK: I think she figured it out and just went, "Screw it, I'm just going to roll with it."
+
+DOUG: I'm always grateful for her generosity and forgiveness.
+
+## Narrating, editing and mastering her own audiobooks
+
+DOUG: But let's move on from me. You talked a little bit about your acting. You narrate, edit and master your own audiobooks, dozens of them, since 2020. How much did your acting and voice background set you up for that, and what surprised you about doing it yourself?
+
+CINDY: It was really a money thing in the beginning, when, like I said, none of my friends were buying my books.
+
+NICK: Your friends are the worst.
+
+DOUG: In the show notes there'll be a list of Cindy's friends who did not buy her books. Specific call-outs to everybody. Y'all have got time right now. The show comes out in a couple of weeks. If you hurry…
+
+NICK: If you're a friend of Cindy, buy her book now.
+
+DOUG: Buy a book and leave a review. You've got about a week.
+
+CINDY: Exactly. I need to see your name in the comments.
+
+NICK: What a marketing strategy. It's like a mob-based marketing strategy. Buy my book or die.
+
+CINDY: My favourite is that some of my friends reached out three or four years after I published my first book and said, "Hey, I just read this, and it's actually pretty good." And I was like, where were you three years ago?
+
+DOUG: The surprise in their voice. My favourite comment was from somebody very close to me, who said it was almost like a real book.
+
+CINDY: Like a real book. And I have to say, my friends truly are amazing. It just took them a little while to get on the bandwagon, which I totally get. But I wasn't making very much money, and I was looking at the reality of what it would cost to make an audiobook. My husband is an eye doctor. He sees people all day long who can't read, or can't use their eyes the way they'd like to, or find it very straining. And I was a young mum at the time, with little kids, and the only way I could read books was to listen, because I was pulled in a thousand different directions with four young kids. So I felt I needed to get my stuff in audio. That was an audience I really wanted to reach, but it was so cost-prohibitive. When I was looking at hiring a narrator, I realised I had pretty much all of these credentials. I'd taken the same acting classes, I'd done a lot of these things, so maybe I could do this.
+
+CINDY: But the last piece, figuring out the editing, the mastering and the production, was the learning curve. So I reached out to a friend of mine who is an audio engineer. He's the head of audio engineering at CU Denver. I said, "I'm not going to be able to wrap my brain around this right now, but can you help me set up a system that would work for me with this DAW? If I'm using this software, how could I set it up so I have an easily editable system and get the specs for publishing to Audible?" He helped me set that up. Initially I was recording in my living room. I had a little foam thing around my microphone and a pillow on top to make sure it wasn't echoing. It was so bad. And now I've graduated to a homeless tent, which is amazing.
+
+NICK: It's a really big upgrade. Did you have to turf somebody out before you moved in?
+
+CINDY: Yes.
+
+DOUG: That person who didn't read her book. She said, "Did you read my book?" and they said, "No," and she said, "Get out of my tent."
+
+NICK: Down-on-their-luck friend, now booted out of tent.
+
+DOUG: Well, we already heard earlier about her kicking her kid out of the basement.
+
+CINDY: That's just what I do.
+
+NICK: We see a trend.
+
+CINDY: We initially built a PVC structure, but it turned out the audio blankets were too heavy for it, and it started sagging. So my husband built an actual two-by-four structure out there for me.
+
+DOUG: But don't you live way up north? Doesn't it get cold in your little homeless tent?
+
+CINDY: Oh, Doug, let me tell you. Yes. And in the summer, I'm stripping off layers. I also started recording live. That was one of the things I did to get visibility. Anything I was already doing that I could repurpose for content, I was going to do. So I was recording my audiobooks live on TikTok, and that gained a lot of traction back in the Wild West days of TikTok, when it was really good.
+
+NICK: Well, you're in there sweating and taking your clothes off, so that's all right. Maybe it wasn't TikTok, maybe it was OnlyFans, but still, they went viral and they made money.
+
+CINDY: We joked with our friend Kyla Stone one time about doing OnlyFans where we just read our books. Don't do anything, just sit there and read. Just have the camera on your feet. It's fine.
+
+NICK: Kyla would get a million views, and Doug and I would be at one, and we'd be really worried about that one.
+
+## A word from our sponsor, Draft2Digital
+
+DRAFT2DIGITAL: You know what nobody tells you about self-publishing? How much of it isn't writing. Formatting files, uploading your manuscript to store after store after store. Draft2Digital handles all that for you. Their tools give ebooks and paperbacks the polished look readers expect, and they distribute to retailers and library systems worldwide. It saves a ton of time, and if you get stuck, their customer service is world class, so you can spend more time writing. Draft2Digital, self-publishing with support. Check them out at draft2digital.com.
+
+## How audio changed the way she writes
+
+DOUG: You'd already listened to a lot of audiobooks, so maybe your writing already took audio into account. But for a lot of us, when we first hear our books on audio, it changes the way we write.
+
+CINDY: Absolutely. It one hundred per cent changed the way I write: my characters, my plots, my hooks, my dialogue tags, everything. I think one of the best things you can do as a writer is read your stuff out loud or listen to it read out loud, because it becomes painfully obvious what you rely on.
+
+NICK: So don't listen to yours, Doug. But for everybody else…
+
+CINDY: It absolutely changed my writing style and made me a much better writer. Because I had audio in mind as I was writing, I would write my characters slightly differently. The dialogue tags were the biggest thing. One thing I didn't expect was the way I write my descriptions. When you're listening to something, you don't have the benefit of scrolling down the page a little and setting yourself in the scene, so you have to be really careful to set the scene before your character enters. Those are things you don't think about before you start recording audio. It really changed so much about how I run my business, to the point that I started prioritising audio with an audio-first strategy. I was lucky that audio was booming and has continued to boom as a publishing format. It's been really awesome, and it's easy to find listeners.
+
+## Giving away full audiobooks on YouTube
+
+DOUG: That's pretty awesome. You do something that a few years ago most people would have said was crazy, but now it makes a little more sense. You give away full audiobooks free on YouTube.
+
+CINDY: I do. And like I said, a few years ago I can assure you people would have said it was crazy.
+
+DOUG: So how does that work for you, why does it work, and what does it do for your sales on other platforms like Audible or Chirp?
+
+CINDY: That was one of the benefits of doing social media. I started to see that people were very platform-specific. Some people spent time on both TikTok and Instagram, but most people had a single platform they spent the most time on, and I started to see that with audio too. People on social media would say, "I only get my audiobooks from Libby," or "I only have an audiobook subscription," or "I love getting discounted books on Chirp." So when this opportunity to put stuff on YouTube came up, and people were talking about cannibalisation, saying don't give stuff away for free because your sales on other platforms will go down, I just didn't believe that was true. What I was seeing on social media was that people were so loyal to the platform they were on. Somebody listening on Audible is just not going to go and look for an audiobook on YouTube. That's not the buyer behaviour or the reader behaviour. That's what made me want to try it. I felt there was an opportunity to capture a totally new audience, and that has been true for me. I see the most overlap between Spotify and YouTube. Once Spotify joined the audiobook game, I started seeing comments like, "I just used my fifteen hours on Spotify, and now I've come to your channel to finish the book because I'm out of hours." But other than that, nobody I've seen on my YouTube channel says, "I listen to this to supplement my Audible subscription." That's not the audience. What I do see a lot of on YouTube and Spotify is people who have never listened to audiobooks before, who are getting into them because those platforms have them available, which is really cool.
+
+DOUG: My twenty-something kids listen too. Almost all of them use Audible, but my daughter loves listening on YouTube.
+
+NICK: You have twenty kids? We all knew something was up.
+
+CINDY: Commas matter, Doug.
+
+DOUG: There was a comma. You just couldn't see it, because I spoke it.
+
+NICK: That's why I sprinkle commas liberally in my manuscripts, so there are none missing.
+
+CINDY: You're like the Shatner comma. It's everywhere.
+
+NICK: Absolutely. So, Cindy, to be clear, your YouTube doesn't bring people from YouTube to the other audio platforms. So the big question would be: how do you get any money out of it? Why do you do it? You have to have enough people on YouTube for it to start monetising, is that correct?
+
+CINDY: Correct. But honestly, like I said at the beginning, I don't think the power of social media is just in making money. I think the power of social media is the testing, the community and the super fans you can build. So for me, YouTube was never "I have to get monetised." It was another opportunity to share my work with new people, and I'm going to trust that the more I do that, the more my brand will build and the more people will come into my ecosystem, because I believe I have really good books. My books have never been super mainstream. They've never been killer sellers that are easy to market. I've always had to work a little, especially because my steam level is in the middle. I don't write smutty, but I don't write squeaky clean either, so it's a bit harder algorithmically to find my readers in places like Amazon. But on social media it's pretty easy. There are tags for that, and there are people looking for very specific niche content. So putting my stuff on YouTube was just another pool to put my stuff into. And eventually I did get monetised. It took about a year. I think I made a whole thirty cents my first month, which felt really great. I was killing it.
+
+NICK: That's not bad.
+
+DOUG: I'm just going to say, I drove out to Vegas this year and made forty-two cents in rewards from Marathon, so I might be beating you. I got that email today.
+
+NICK: Really successful. Three hundred and forty dollars' worth of petrol later.
+
+DOUG: Three hundred and forty, I wish. I do have a couple of technical questions for you. When you're doing YouTube, you're talking about the entire book. So if you have an eight-hour book, you just drop it in, with no breaks, straight through, right? And what is the image you put behind it? Is it just one static image for the whole thing, or do you have to come up with some kind of cartoon?
+
+NICK: Make a movie to go behind it.
+
+CINDY: Well, think about the file size. If you have a nine-, twelve-, sixteen- or twenty-hour audiobook, the file sizes were the biggest technical issue when I first started posting. I relied on a lot of people online who were experimenting with different things, and eventually we discovered that if we found software that could make our videos, we could pop in the audio, put up a static image, set everything at one frame rate with a keyframe every four frames, and then the file size was really reasonable and we could upload it. The first couple of books I uploaded took about thirty-two hours to upload. It was insane.
+
+NICK: Oh, wow.
+
+CINDY: So that has significantly changed the process, which is great. But I've tested everything. We tested posting one chapter at a time, or a third of the book at a time. There were a handful of us all testing these different things and sharing what we found. A few people had more success with virtual backgrounds, or things happening along with the story, like changing scenes or images. But I found, as did most other people, that keeping it super simple and posting one static image was the way to go. It has the book cover on it and a background with some words. I've tested things there too, like whether you need to say "free audiobook" on your thumbnail. I found the most effective thing is just a little hook, something like "She paid for a cruise but got a shirtless man," that draws people in. That's again the beauty of social media: you test things and see what works and what sells your books. So yes, I only made thirty cents that first month on YouTube, but I actually made a lot more than that, because I learned how to market my book, and a lot of people who saw my book entered my ecosystem and became lifelong listeners and readers. And now I'm making a lot more than that on YouTube with monetisation.
+
+NICK: Like a full seven dollars. Astronomical growth.
+
+CINDY: But people come on and say, "I loved this so much that I went and bought all the hardcovers," or "I loved this so much I bought the paperbacks for my mom for Christmas." So I do think it brings in sales, especially for physical copies. Fans love to tell other people about the things they're fans of.
+
+NICK: So that's where your gain is. You keep coming back to growing your ecosystem. Out of a hundred people listening to you on YouTube, if ten of them tell some friends and those friends buy in a different format, then it's gold. So where do the ads drop in? Does YouTube put them in wherever the hell it wants, and is it any good at it? Because most of these things, like the streaming services, put them in really awful places.
+
+CINDY: Oh my gosh. I think things are changing on all these audio platforms, and I'm excited to see where we go from here. But up until now, YouTube was not really optimised for long-form content like this. If you clicked the button for automatic ad slots, it would put about fifty ad slots in the first twenty minutes of your audiobook, which is terrible for listeners. So you can choose where to put your ad slots. When you upload your file, it gives you an audio readout, and the easiest thing for me is to look for the chapter gaps. I pop an ad in every fifteen to twenty minutes. I've tested that as well, to see how close together I could go before listeners got annoyed, versus putting them so far apart that I wasn't really making any money on the audiobook. But a common misconception is that putting ad slots in your audiobook means ads will automatically be sold. It has to be desirable content for advertisers to want to pay for those slots. So putting in ad slots doesn't mean you'll automatically make money on that video.
+
+DOUG: We're running short on time, and we've got a bunch more to ask you, so we'll fire these off quickly. Pirating. Are you worried about it? Have you experienced pirating from YouTube?
+
+CINDY: That's another really common question. I found my audiobooks pirated before I ever put my stuff up on YouTube, so I don't feel putting it on YouTube made me more likely to be pirated. I still find pirated copies of my stuff all over the place. But what's really nice, and I've heard some people have struggled with this process but I haven't had any issues, is that when I find a video that infringes my copyright, I put in a takedown request. I do a monthly search, or I have my assistants do it, and now you can even have Claude search and compare those things. The video is usually gone within thirty seconds to a minute of my putting up the takedown request. So YouTube has been pretty good about that in my experience. But I don't get too up in arms about stuff like that. You do what you can, and if it keeps popping up, it keeps popping up.
+
+DOUG: My youngest kid got excited when he found my book on the Pirate Bay. He said, "Dad, you made it!"
+
+CINDY: Honestly, that means you're getting enough traction that somebody's paying attention.
+
+## Where Cindy uses AI, and AI narration
+
+NICK: AI is everywhere in our business right now. Could you give us an idea of where you use it, where you won't, and where you land on AI narration?
+
+CINDY: That's a great question for narrators, because I think a lot of narrators feel very threatened by AI doing their work. I don't necessarily feel that way. Again, I think it's different pools of readers. I described going into self-narration because it was so cost-prohibitive, and I think there are a lot of books that just aren't going to be made into audio because the time or money cost is too high. So having an option to give people accessibility in audio is a really good thing. I know some people who have been having Alexa read them their books for the last five or six years, because they couldn't read them, and that's a really crappy way to hear a book.
+
+NICK: It is. Not great.
+
+CINDY: Would not recommend. So for accessibility purposes, it's really amazing. I don't think narrators are ever going to be out of a job. So many people love listening to human voices. So I don't feel threatened by it. I think it's just different products and different ways to reach readers. And again, when you're trying to build a brand, is that the strategy you'll choose? Probably not. You're going to want to connect with your readers in a different way.
+
+CINDY: As for how I use AI, I find it incredibly helpful for implementation. Speaking about social media, there are so many tedious tasks in every part of our businesses: uploading a million files to all the platforms where you sell your audiobooks or ebooks, updating back matter, posting daily on six different social media platforms. All of that takes a lot of time, and it's tedium. It's not something you have to be good at. You just have to click the buttons over and over again, and I feel AI is really excellent at that, especially with platforms that have API integrations, where you can say, "Here's all the content I created. Go ahead and schedule it." It saves so much time. I do still have two assistants, and they do some of that work as well, but I use AI to implement a lot of those tedious, repeatable tasks. As a creator, my skill set is very much in ideas and vision for where my business is going. I have all these exciting things I think about and want to implement, and staying on track with them is difficult. So being able to put that in a spreadsheet and have different programs remind me where I'm headed and what I haven't finished, a little bit like a manager keeping me on task, is super helpful. So I use it in all of those ways, and I'm always looking for new ways it can help me be more organised and systemise things.
+
+DOUG: You talked to us a little bit on the side about some of this, and I did some of it, and it has blown me away how awesome it is.
+
+CINDY: Amazing, right? When you talk about being consistent, a year seems so long, but it's really not if you have a system for it.
+
+## A word from our sponsor, Author Nation
+
+AUTHORNATION: We both attended Author Nation in November. Doug, what were your big takeaways?
+
+AUTHORNATION: You mean besides the amazing networking? I came away with new ways to market with both ads and my newsletter. But this was your first time attending, so what did you think of it?
+
+AUTHORNATION: I had a great time. I really enjoyed our panel with our thriller friends Mary Stone and Cheryl Bradshaw, and I've been busy implementing everything I learned since I got home.
+
+AUTHORNATION: Are you going next year?
+
+AUTHORNATION: Absolutely. I've already signed up.
+
+AUTHORNATION: Me too, and you can as well, at authornation.live.
+
+## Automating social media with Claude and Canva
+
+NICK: We don't have a lot of time, but let's touch on this at the top level, because we've both been at NINC and Author Nation, we've been in chats and in some groups with you, and the content you've brought to the table on how you run a lot of this stuff has been amazing. So, a big-picture overview of using AI such as Claude to automate a lot of what you're doing on the social media platforms, along with Canva. Touch on that a little.
+
+CINDY: Absolutely. My rule in my business is that anything I have to do more than once gets a system and an automation. Any task I'm going to have to repeat in the future is something I want to create a system for, whether with my human assistant or an AI assistant. Social media with Canva is one of those things. Every week and every month I'm creating new content, so I wanted a system that would work for that. The first thing I ask is: what's the stuff I hate doing? What makes me inconsistent with this? Is it the content creation, or is it the posting? Where is the breakdown in my own human system where I could insert something? I really wanted to take a lot of that off my plate. So I started figuring out the integrations with Claude, and initially with ChatGPT when it first came out, and realised there were some things it did really well and some things it didn't. One of the things it does really well is integrating between an aggregator, I use Vista Social, and Canva.
+
+CINDY: When I create my content, I have organised folders in Canva for each social media platform, because I run different content on TikTok, Instagram and YouTube. So I have folders in Canva where I create content and my assistants create content. We do a lot of that work. I have hook sheets of everything I've learned about my books: which scenes sell them, and which types of hooks and tags sell them. I have those in a spreadsheet. I know some people who don't use a spreadsheet at all and just have Claude look at their manuscript and come up with different ways to sell it. I like a bit more control, and I feel the value is in the learning, so I don't want to take that away from myself. I want to learn how to be a better copywriter and how to have better pitches for my books, so I keep track of those things. Then I create the content with those pitches and hooks in mind, different for different platforms depending on what we're trying to accomplish. They all go in those folders, and I can point Claude to those places and say, "Every month I'm going to have a different folder with different content for each of these platforms. On a repeating monthly cycle, you're going to look at these and post them, with these captions I've already pre-approved or my assistant has written, on all of these platforms." At first I was a bit more involved in approving it and making sure everything looked good, but we've got it running at such a good clip now that I don't even worry about it, because it's all stuff we've used before. It's repurposing the captions and the hooks and having it all posted every month. And every month I revisit those things, because maybe I've found a hook that's working even better than the other ten I was using.
+
+DOUG: So you're able to judge those based on the reactions and so on.
+
+CINDY: Exactly. Every month I hone which hooks we'll continue to use, make a new spreadsheet or whatever, and keep learning and growing that way. So after you've done that for a year or two, you have twenty hooks and twenty scenes from every one of your books that you know, when you put them out there, will bring people into your ecosystem and sell books for you.
+
+NICK: It is truly mind-boggling, having spent some time around you, the volume of content you're able to produce in this automated world. Obviously it takes quite a bit of time to build, but once it's built, it's an engine that runs itself. Really impressive.
+
+## Author superpower and the wheel of questions
+
+DOUG: We're out of time, so there are a couple of questions we ask everyone to wrap up. What do you think is your author superpower?
+
+CINDY: I think my author superpower is irrational optimism. I believe I can do stuff, so I often jump in before I know how difficult it's going to be, which leads to me doing things I might never have tried otherwise.
+
+DOUG: Nick's is irrational pessimism, I think.
+
+NICK: "I don't know if this is going to work, but I'm pretty sure it's not. Not worth trying."
+
+CINDY: Oh my gosh.
+
+DOUG: All right. Our final question is our spin-the-wheel question.
+
+CINDY: Okay, amazing. I've heard you do this before, but I've never actually seen the wheel.
+
+NICK: It's a real wheel. Tell everybody. Some people say it's not a real wheel.
+
+DOUG: It totally is. I had to fix one of the screws while we were waiting.
+
+CINDY: Did you make that wheel? Who made it?
+
+DOUG: No, Amazon.
+
+NICK: Some little guy in a Chinese sweatshop made it, and we bought it from Amazon.
+
+DOUG: Technically you can get it from Whirl World of Fun, in case anybody was ever wondering where you can get one.
+
+CINDY: I thought Doug made it.
+
+NICK: Doug can't even make lunch.
+
+CINDY: I thought he even put the little pegs on it. I was so impressed. I thought, Doug is crafty.
+
+DOUG: If I had made it, it would be one of those things that wobbles all over the place. The suspense is killing me. Okay, I think we've done this one before, Nick. If you're on a desert island…
+
+NICK: That happens with a wheel when there are so many questions. That's a maths issue.
+
+DOUG: I don't know why this question came up again. We do change them out, but I've had this one before. If you're on a desert island, what's the one snack you get to take with you, with an unlimited supply?
+
+CINDY: Oh man, I would have to say nachos, for sure. But a very specific kind of nachos: chips with melted cheese, and only sour cream and salsa. That is my go-to.
+
+DOUG: That's me. I knew we were friends for a reason. I will say it's not a bad idea, because if you throw the meat on there, you get multiple types of food.
+
+CINDY: I'm probably going to have a myriad of diseases on that island.
+
+NICK: The food pyramid is perfect with nachos, because you have your grains, your dairy and your plastic cheese.
+
+CINDY: Exactly. All I need to do is add some jalapeños, and then I'm totally set.
+
+DOUG: There are your veggies right there. All right, Nick, what's your fancy?
+
+NICK: I was trying to think of something that'll outlast the cockroaches, so it'll last a while. Maybe Ho Hos or something. Aren't they an American snack thing? Made of all preservatives, so they'll never go off. Twinkies. There we go. A big box of Twinkies would be mine.
+
+CINDY: Totally. Oh, that's so funny. Doug?
+
+DOUG: Snacks. I'm going to be kind of stupid, but I'm going to say bananas, because that's probably my favourite snack as well.
+
+NICK: Look up, you idiot. They're in the palm tree above your head. You don't have to bring them.
+
+DOUG: I was going to say water would be nice, but…
+
+NICK: There's Doug sitting in the sand on his desert island. He says, "I want bananas," and a bunch falls on his head.
+
+CINDY: Doug is never going to poop again on that island.
+
+NICK: Ladies and gentlemen, Cindy Gunderson. Thank you so much for joining us on the show. There's nothing I can think of that's better to end the show on than a Doug-pooping joke.
+
+CINDY: Perfect ending. That's been perfect. Thanks for having me, guys.
+
+DOUG: Thank you so much, Cindy.
+
+## Wrap-up
+
+DOUG: Man, that was great. She's got so much information, it's insane.
+
+NICK: She's amazing. It's been a real pleasure meeting her over the last six to nine months at various events. She's full of good stuff, and she's absolutely a sweetheart.
+
+DOUG: She's so kind. I would definitely say check her out. And make sure you check out the Patreon. We had a very long Patreon session with her. If you haven't supported the show, jump on over to patreon.com/thetwoauthorspodcast. If you get any value out of this, and we had a really good one with her, it's going to really help you out, and your kindness helps us cover the cost of the show.
+
+NICK: Absolutely. Big thanks, of course, to our friends over at Vellum.
+
+DOUG: We thank you guys for your support. Go to tryvellum.com/twoauthors to find out more. You'll find that link and all of Cindy's links in the show notes. Until next time, guys, be cool to each other.
+
+NICK: And fair winds and following seas.
+
+ANNOUNCER: You've been listening to The Two Authors' Podcast with Nicholas Harvey and Douglas Pratt. Subscribe on your favourite platform for new shows coming every week.

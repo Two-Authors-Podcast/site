@@ -1,0 +1,9 @@
+{
+  "speakers": {
+    "CINDY": ["Cindy Gunderson", true],
+    "ORIANA": ["Oriana Leckert", false],
+    "AUTHORNATION": ["Sponsor", false],
+    "DRAFT2DIGITAL": ["Sponsor", false]
+  },
+  "guest_bio_html": "<p>Cindy Gunderson writes romance and women's fiction, including her hockey romance series, and narrates, edits and masters her own audiobooks. She began publishing in 2019 with a dystopian trilogy and found her audience by telling stories from her characters' point of view on TikTok. She now posts full audiobooks free on YouTube and uses Claude, Canva and her assistants to automate her social media. Oriana Leckert of Kickstarter asks this episode's Two Authors' Question.</p>"
+}
