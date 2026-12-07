@@ -1,0 +1,9 @@
+{
+  "speakers": {
+    "REAGAN": ["Reagan Rothe", true],
+    "TOM": ["Tom Donnelly", false],
+    "AUTHORNATION": ["Sponsor", false],
+    "DRAFT2DIGITAL": ["Sponsor", false]
+  },
+  "guest_bio_html": "<p>Reagan Rothe is the founder of the independent publisher Black Rose Writing, which published its first book in 2006 and went full-time in 2009. The press now has more than six hundred authors under contract and releases about a hundred titles a year across thrillers, mystery, historical and women's fiction, romance and memoir. He is also an author himself, writing as Walter Oscar. Tom Donnelly asks this episode's Two Authors' Question.</p>"
+}
