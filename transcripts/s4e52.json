@@ -1,0 +1,9 @@
+{
+  "speakers": {
+    "MEGAN": ["Megan McDonald", true],
+    "KATIE": ["Katie Mettner", false],
+    "AUTHORNATION": ["Sponsor", false],
+    "DRAFT2DIGITAL": ["Sponsor", false]
+  },
+  "guest_bio_html": "<p>Megan McDonald is the author of the bestselling Judy Moody series, illustrated by Peter H. Reynolds and published by Candlewick Press, along with its Stink spin-offs and many picture books. A former children's librarian and bookseller from Pittsburgh, she published her first book, <em>Is This a House for Hermit Crab?</em>, with the editor Richard Jackson. Judy Moody is now published in around twenty-five countries. Katie Mettner asks this episode's Two Authors' Question.</p>"
+}
