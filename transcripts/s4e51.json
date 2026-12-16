@@ -1,0 +1,9 @@
+{
+  "speakers": {
+    "JAMES": ["James Blatch", true],
+    "CISSY": ["Cissy Mecca", true],
+    "AUTHORNATION": ["Sponsor", false],
+    "DRAFT2DIGITAL": ["Sponsor", false]
+  },
+  "guest_bio_html": "<p>James Blatch and Cissy Mecca host the Self Publishing Show podcast. James writes military and Cold War fiction and co-founded the Self Publishing Formula. Cissy writes romance under several pen names, from medieval to contemporary and fantasy, and runs author retreats. In this year-in-review episode they join Doug and Nick to discuss Kindle Plus, Audible's new royalty model, Meta ads, the Anthropic settlement, the arguments over AI in the author community, direct sales and what 2027 may bring.</p>"
+}
