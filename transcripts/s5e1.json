@@ -1,0 +1,9 @@
+{
+  "speakers": {
+    "TONY": ["Tony Lee", true],
+    "MATTY": ["Matty Dalrymple", false],
+    "AUTHORNATION": ["Sponsor", false],
+    "DRAFT2DIGITAL": ["Sponsor", false]
+  },
+  "guest_bio_html": "<p>Tony Lee is a <em>New York Times</em> bestselling writer of comics, graphic novels, radio and screen work, whose credits include Marvel's <em>X-Men</em>, Doctor Who and <em>Pride and Prejudice and Zombies</em>. Since 2020 he has self-published more than sixty crime and thriller novels as Jack Gatland, including the Detective Inspector Declan Walsh series. Matty Dalrymple, author of the Ann Kinnear and Lizzie Ballard novels, asks this episode's Two Authors' Question.</p>"
+}
