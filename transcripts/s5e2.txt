@@ -1,0 +1,467 @@
+## Cold open
+
+DOUG: How often should I change out my burner phone, then? That's really, I guess, my question for you right now.
+
+LYLE: Before and after each crime.
+
+NICK: That's, hypothetically, a lot of burner phones.
+
+ANNOUNCER: Welcome to The Two Authors' Podcast, an entertaining chat show hosted by bestselling mystery and thriller authors Douglas Pratt and Nicholas Harvey, in lively, humorous and informative conversation with distinguished guests who share their thoughts and experience about forging a successful author career.
+
+## Vellum, wide pre-orders and the right links in the back
+
+NICK: Welcome to this week's show, brought to you as always by the best formatting solution in the whole wide world, Vellum.
+
+DOUG: Vellum. They're so amazing. You know, I was actually working on some stuff. One of the great things I like, because I've told you before I like to do my pre-orders wide, is that even though I'm normally in KU, it'll release to Kobo and Apple, and they set it up so that all those links in the back go to the right places. Apple's really funny about getting links to Amazon in their books. So, man, Vellum just makes it click and you're done. It's so easy.
+
+NICK: I used that with the Tropical Authors when I did the formatting for the Tropical Authors book, when we released them wide.
+
+DOUG: Yep. I remember that.
+
+NICK: Super, super easy. It's so nice to do that, and then it's easy to send it to where it needs to go. They all come out, each one in the little file that you get when you compile it.
+
+DOUG: Mm-hmm.
+
+NICK: We call it compiling, right? Or export it, or whatever. It becomes a little file for Kobo and Kindle, and it's so easy. I do love that it makes everything...
+
+DOUG: Perfect.
+
+## Patreon
+
+NICK: A big thank you to all of our Patreon supporters. If you're getting value from the show, just pop on over to patreon.com/thetwoauthorspodcast. It's five dollars a month. It's a little bit of an increase, but you're going to have this new, cool, fun episode just with us, so you get bonus questions and all sorts of fun things.
+
+DOUG: Good stuff in there, people. Check it out.
+
+NICK: Check it out.
+
+DOUG: You can jump in for free, and there's a sample of the monthly show in there. If you get through here and you're like, "Man, I sure wish I had more Doug and Nick," then you can jump over there and catch a whole extra episode.
+
+NICK: Nobody ever... Not even our wives are like that.
+
+DOUG: Especially not them.
+
+## The Two Authors' Question from Cindy Gunderson
+
+NICK: And we have a great guest today. He's come back again: D.P. Lyle. He's going to chat with us a little bit about forensics shortly. But first, we have a Two Authors' Question from our recent guest, the Cindy Gunderson.
+
+DOUG: The Cindy! Ooh, thank you, Cindy Gunderson, for sticking around for a Two Authors' Question for us. What have you got for us?
+
+CINDY: Man, I was really tempted to just ask about bananas again. But in fact...
+
+NICK: Thank you for not asking about bananas.
+
+DOUG: That's a slippery subject, so I could peel it all the way open and find the layers.
+
+NICK: Let her ask the question. For the love of God, please let her ask the question.
+
+CINDY: Okay, here it is. Are you ready? If you didn't have to think about marketability at all for your books, and these books were just going to sell no matter what, what three genres would you mix?
+
+DOUG: Oh, three genres to mix. Three genres. Let's go with a sci-fi western.
+
+NICK: Oh God, you're kidding me. *Cowboys and fucking Aliens*? You've got to be shitting me. That was the dumbest movie, the worst script ever written in the history of freaking mankind.
+
+CINDY: No, he's still got a third. He's got a third. It's going to redeem it. What's your third genre?
+
+DOUG: LitRPG sci-fi western.
+
+CINDY: I love that. That's amazing.
+
+NICK: That might have hope.
+
+CINDY: Okay, what about you next?
+
+DOUG: Not like the rest of my books have any hope. He's like, "That one might do all right."
+
+NICK: Well, I'm stupid enough not to write to market, so I actually write mostly what I want to write. So I'd want to write the same thing: mystery, adventure and scuba diving.
+
+CINDY: Okay, I love that. And I think it's so amazing that you found a way to sell the stuff that you love, because isn't that what we're all trying to do?
+
+DOUG: No, no, no. He writes it. He doesn't sell it.
+
+NICK: It's my longest series, that sells the least, that has the most fan following. Small, but...
+
+CINDY: Oh my gosh!
+
+NICK: Very dedicated fans.
+
+DOUG: Yeah, you have some dedicated fans for it. What about you? What have you got?
+
+CINDY: Ooh, okay. So, like Nick, I have run the gamut with unmarketable books, right? But I think my favourite would be a cozy women's fiction and then some kind of niche romance, like romantic suspense, something like that. Could you do a romantic suspense that was cozy and also taught life lessons? That would be intriguing. I would love to write that.
+
+DOUG: Hmm.
+
+NICK: Right.
+
+DOUG: Yeah, and you gave my banana question a lot of problems there, I'm telling you.
+
+CINDY: I think it's fun to play with that. In one of my romances... So, I do not write spicy, right? But one of the tropes that's really popular in spicy romance is spice lessons, where the male main character is teaching the female character how to have a physical relationship, right?
+
+NICK: Yeah, for sure.
+
+DOUG: Listen, you're either in or you're out. It's either steamy or clean.
+
+NICK: In, out.
+
+CINDY: It works, yes. But it's that inexperienced versus the very experienced, right? And I was like, I want to write that in clean romance. Could I figure out how to do that? So I've played with that in a couple of my books, and I think it's really fun to twist those tropes and see if you can bring them into a new genre. Although I do think the idea of a mansplained romance would be pretty hilarious.
+
+NICK: That would be funny. It'd get the [unclear] read.
+
+DOUG: Yeah, you know what, I guess.
+
+NICK: Brilliant, Cindy. Thank you so much. Great question.
+
+CINDY: Thanks, guys.
+
+## D.P. Lyle's path, from cardiology to thirty books
+
+NICK: Welcome to the show, Doug. It's always great to have you on with us.
+
+LYLE: Love being here. Thank you.
+
+DOUG: So we've had you on before, so we're going to do a little shortened version, but give us a CliffsNotes background on your publishing career, and go.
+
+LYLE: Well, thirty years, and I've got thirty books done: twenty-seven published, three more in the pipeline. And that's kind of it. I write thrillers and mysteries, I wrote a historical, and I've worked with the For Dummies people to do a couple of books with them, things like that. And then of course there's Outliers Writing University. I have to run that, and whatever Kathy tells me to do, I do.
+
+NICK: Okay, well, you do need to fill in the bit that came before and during the early thirty years. You actually had a living doing something else, which was...
+
+LYLE: Yeah, I practised cardiology for about fifty years.
+
+DOUG: That little thing, yeah. A little bit of a doctor thing that he had.
+
+LYLE: A little thing. So, about thirty years ago... I always loved to spin yarns, and in the South, as you know, Doug, if you can't spin a yarn they're not going to feed you. So you've got to spin a yarn, and I could always do that. In fact, everybody I knew could do that. Friends, Romans and countrymen, everybody could spin a yarn in the South. But I always said, "I have some stories. Maybe I'll write one," because I love books. I read all the time. I would like to write a book. And I said, "Well, when I retire, I'll do that." Well, thirty years ago I said, "I'm not going to retire any time soon. So if not now, when?" So I went and took a few classes at the University of California, Irvine, then joined a couple of writing groups, and the rest, as they say, is history.
+
+## What has changed in forensics in ten years
+
+DOUG: Well, that's right. And you've taken your vast knowledge of cardiology, as well as other medical fields, and you wrote *Forensics for Dummies*. And you've basically now done a rewrite of it, right? It's the first new one in about ten years or so.
+
+LYLE: This is the third edition. The first one was 2005, the second one was 2015, and now this one is 2026.
+
+DOUG: So what changed so much in forensics that it needed a new edition?
+
+LYLE: Well, honestly, between version one and version two there wasn't a lot. There was some in the DNA world and a few other things. But boy, in the last ten years things have changed. DNA has entered a whole other world, with genealogical DNA, and with phenotypical DNA, where they can use your DNA and actually draw a picture of what you look like, with comme ci, comme ça accuracy, but at least it's something. And then the other is digital forensics, which is a world that did not really exist ten years ago. They would look at your phone and your computer, but boy, it has exploded in so many ways. So in this book I had to add an entire chapter on digital forensics. And wow, trust me, they know everything you're doing, in real time, all the time.
+
+NICK: Oh, that's encouraging.
+
+DOUG: Nick, stop looking at that. Whatever website you're on, Nick, turn it off now.
+
+NICK: Yeah, yeah, yeah.
+
+LYLE: They know everything. Your phone tells on you, your pacemaker tells on you, your Fitbit tells on you, your car tells on you, your Alexa or whatever thing you've got in your house tells on you, big time. And it even records when you don't want it to record. And of course they can listen on your phone even when it's off.
+
+DOUG: Yeah, that's always encouraging, isn't it? When you've got it turned off and in your pocket, like you do, and you have to log in with your face or your finger or whatever you do, it's still on and they still have access to it.
+
+LYLE: That's when it's sleeping, yeah.
+
+NICK: That's not disconcerting at all, is it?
+
+## Geofencing, Flock cameras and burner phones
+
+LYLE: And one of the cool things is what's called geofencing. This was in the Guthrie case that got so much press in Arizona. What they can do is draw a circle around an area, and then they have equipment that will look at every car and every cell phone that comes and goes in that place, time-stamped and everything. So if you've got someone who did something, and you don't know if they have accomplices, well, guess what? Their accomplices might be there too. And so now they see, "Well, what was this car doing in this neighbourhood? What was that car doing in this neighbourhood?"
+
+DOUG: And those Flock cameras are keeping an eye on you. They're able to see when you go to different people's houses. If I go to Nick's house after he robs a bank, then they're going to be like, "Huh. Doug's probably an accomplice."
+
+NICK: Yeah, I think that's a given. If you robbed a bank, you're probably the accomplice and I'm the one that came up with the plan. And that's probably why we got arrested.
+
+DOUG: I was round at your house trying to talk you out of it.
+
+NICK: Yeah, but I'm going to be like, "Nope, Nick did it. Nick was behind it all."
+
+LYLE: Well, you've got to go over there and collect your share of the spoils.
+
+DOUG: Yeah, yeah, yeah.
+
+NICK: You can't trust him to just send it to you.
+
+DOUG: No, he wouldn't. So this edition is aimed more towards true crime fans as well. Is that what I was reading?
+
+LYLE: Since it is factual, it is like a textbook, but it's also for people who like crime fiction novels. They're reading something, or they watch the news, or they watch one of these magazine programmes about a case, and they say, "Well, wait a minute, how did they do that? They kind of skimmed over it. I want to know more about it." So you go look it up and say, "Now I understand what they were doing." That kind of thing. So I think true crime, fictional crime, all of it. People love to know about the science.
+
+## Sponsor: Author Nation
+
+AUTHORNATION: And now let's hear from this episode's sponsor. We both attended Author Nation in Las Vegas at the beginning of November and came away with a ton of ideas for our author businesses. Yeah, they had so many different sessions, I think I needed two of me. But the great news is that the video-recorded sessions are going to be available to attendees at no extra cost. Attend the top sessions on your list, then grab the others you can't miss post-conference. We signed up for 2027 before we even left Vegas. You can too, at authornation.live.
+
+## Writing for readers who think they are experts
+
+NICK: With our knowledge of forensics since *CSI* came out, we all suddenly became experts, right? Did that common knowledge change how you wrote the book and delivered the information? There's probably a lot of misinformation out there now, as well as the things we've learned about DNA just from the news. How did you approach that?
+
+LYLE: To deal with that information: if you set your book in the seventies and eighties, before 1985, you don't have to worry about DNA. You just have to worry about fingerprints and tyre tracks and stuff like that. You don't have to know about DNA because it didn't exist. It came along in eighty-seven as a tool, and then it muddled along and it wasn't very good. But then it got really good in the late nineties with PCR and STR, and then it got really, really, really good in the last ten years, and it does a lot of other stuff. So you have to account for all of that. You can't just ignore it, because it's going to impact your story, and your readers know all this stuff. They see it all the time on TV and in other books. And then again, the biggest thing is digital. You really have to know what's going on there, because you can't take your phone with you when you're going to do a home invasion. They're going to put you in the living room. It's that accurate now. They're going to find you, and they're going to put you in that spot at that time. So a lot of guys get clever and turn their phone off. Well, wait a minute, Joe. You haven't turned your phone off in five years. So why was it off for these four hours? Explain that to me.
+
+NICK: Doug was asking about burner phones. How does it change when it's a burner phone rather than your personal phone?
+
+LYLE: Burner phones are basically phones that are prepaid. They have a chip and a number and an ISP and all that stuff, and you can use them just like regular phones. But they can't be tracked to the owner, because you don't sign up. I mean, if you put your credit card and name and address down when you buy a burner phone and then use it, well, you're an idiot, and they will find you. But most people don't.
+
+DOUG: Yeah.
+
+LYLE: They'll send a guy in to buy a dozen of them and spread them around their crew. But those phones can also be tracked. The data can be downloaded, and all that stuff can be found. It's just that you can't tell who bought the phone, unless somebody remembers that person coming in, or there's video surveillance in the car park or in the store.
+
+NICK: There's video surveillance everywhere now.
+
+LYLE: Everywhere. So all of that stuff is there. But a burner phone doesn't give your signature unless you do something stupid.
+
+NICK: Right, but it can still be location-tracked once you know who's in possession of it, right?
+
+LYLE: They can look at all the emails and all the phone calls and all the texts and all that stuff. It's just that they don't know who's doing it.
+
+DOUG: How often should I change out my burner phone, then? That's really, I guess, my question for you right now.
+
+LYLE: Before and after each crime.
+
+NICK: That's, hypothetically, a lot of burner phones.
+
+LYLE: You turn it on and boot it up, and you want it to last about an hour. And then you want to destroy it.
+
+NICK: Doug's buying his phones at Costco now, in bulk.
+
+## Cameras everywhere, and choosing your setting
+
+DOUG: As a writer, one of the things you touched on is the whole digital forensics side. The fact is, we're videoed everywhere, right? There are Ring cameras, there are Flock cameras, which are huge now, and there are cameras in our houses. How do I commit a crime without getting caught on camera at this point?
+
+LYLE: That's the point. You see these shows where someone commits a crime and they say, "Okay, there's not a Ring camera in that immediate neighbourhood, so we don't have that, but we're pretty sure we know who did this, and we know what car he drives." So what do they do? If I'm going to get from point A to point B, there are several routes that I would likely follow. So they'll go back and look at businesses, they'll look at CCTV, they'll look at these cluster cameras, they will look at everything and say, "We can track your movements." And if you're writing fiction, you've got to account for that. You can't ignore it.
+
+NICK: So changing cars is also important, right?
+
+DOUG: That's always a challenge, because you've got to figure out how you get past the cameras that are everywhere nowadays.
+
+LYLE: Yep. Exactly. It's much harder.
+
+NICK: But the key thing, for us writing mysteries and thrillers, is how much you want this to be included in your books, and it depends what the setting is.
+
+LYLE: Sure.
+
+NICK: We were chatting with another author who was writing spy novels, basically set in London. London is blanketed in CCTV of various descriptions these days. People in America, or in the US I should say, are shouting, "Oh my gosh, CCTV everywhere." It's nothing here compared to what it is in other parts of the world.
+
+LYLE: Privacy is lovely until someone does something really wrong and you want to catch them, and you're yelling at law enforcement, "Please catch this person, because he's killing people." You don't want the privacy rules for that person, just for me, right?
+
+NICK: Exactly.
+
+DOUG: Not that guy.
+
+LYLE: Yeah, just for me.
+
+NICK: But I think when we apply it to our books, you have to decide, right? If you're in a rural setting, you've got a lot more freedom, with fewer cameras and what have you. If you're in a city setting, it comes into play a little bit more. But also how often you use it. It's like anything else. If you're writing murders and the victims are stabbed in every different story, you can't do that. You have to mix up how you kill them. It's the same with the forensic side of things, which is where a book like this is a brilliant resource. You start looking at the different ways law enforcement can use forensics to catch people. But you have to be conscious of it, so it's realistic. If they're in London, CCTV is probably going to be a prominent tool, or how did they dodge the CCTV? How did they get around it?
+
+LYLE: Which implies they have knowledge of where the cameras are, which implies they are not just roaming into the neighbourhood for a crime and leaving. They've cased the place, they've looked at it, they understand the neighbourhood. And if you're in a town of four or five thousand people in the middle of Iowa farm country, you will have cell towers, of course. But how much other stuff would you have? Obviously a lot less than you would in Los Angeles.
+
+NICK: For sure, yes.
+
+DOUG: We got into that when we talked with Craig Johnson. People don't ever believe that you don't have cell signal in Wyoming, but there are a lot of spots in Wyoming that have no cell signal. So you can look at your settings, as you're saying, when you decide where you're going to put it.
+
+## Sponsor: Draft2Digital
+
+DRAFT2DIGITAL: And now a word from this episode's sponsor. You know what nobody tells you about self-publishing? How much of it isn't writing. Formatting files, uploading your manuscript to store after store after store. Draft2Digital handles all that for you. Their tools give ebooks and paperbacks that polished look readers expect, and they distribute to retailers and library systems worldwide. It saves a ton of time, and if you get stuck, their customer service is world class, so you can spend more time writing. Draft2Digital: self-publishing with support. Check them out at draft2digital.com.
+
+## Bite marks, and evidence under scrutiny
+
+NICK: Here's a good question. Your *Forensics for Dummies* has been going for twenty years now. Is there stuff that was in the first edition that's been discredited by now?
+
+LYLE: Well, there's a lot of stuff in there that's being scrutinised, let's put it that way. They still use it, but bite marks and tyre tracks and fractured glass and things like that... Remember, none of this stuff has ever really been what they call scientifically scrutinised. The scientific method is to have a real group and a control group, and it's double-blind, so nobody knows who's getting what and who's doing what. This is great for drugs and stuff, so there's no bias in there. You just get the data. This is a little more difficult than that. It would be hard to set up a study to do that. So at the end of the day, if you take someone like Ted Bundy, he was convicted on a bite mark, really. That was the major piece of evidence. But his teeth were so chipped and twisted and so odd, and they fitted perfectly with the bite pattern. That's pretty strong evidence. So each thing has to be looked at in and of itself, to see: does this make sense? Can you use this? But by the same token, if it wasn't that clear, the defence could say, "Well, how do you know it was his teeth? How do you know he's the one that did this?" You've got to have other evidence. Well, fortunately, saliva has DNA, so there's that.
+
+NICK: Yeah, don't bite your victims. That's just a rule: don't bite your victims.
+
+DOUG: That's too blanket. You're really restricting people.
+
+LYLE: Don't bite people with bad dentistry.
+
+NICK: Yeah, exactly.
+
+DOUG: Wait, hold on. Do they have the bad dentistry, or do I have the bad dentistry? If I have no teeth at all, there'd just be gum marks on them.
+
+LYLE: That wouldn't be very good.
+
+NICK: Or effective.
+
+DOUG: It's hard to bite with no teeth.
+
+## AI, DNA everywhere, and why circumstantial evidence is the best
+
+NICK: Okay. So one thing that comes with the increased skills in forensics, and with what we're talking about with CCTV, is what limits law enforcement so often: they're getting so much data now. Somebody has to sort that. Somebody has to go through it and find what's going on. How much are AI tools coming into play now?
+
+LYLE: More and more and more, because they can handle large amounts of data very quickly. If you go to a crime scene in a house where a family lives, whose DNA might you find there? The family members, the cops, the perpetrator, the next-door neighbour, the friend who came and knocked on the door and tried to sell them Christmas cards. Yeah, you may find their DNA. Anybody who traipses through can drop cells and hair and fibre and all that, and leave their traces there. So you have to look at it in context. This is why people always say about circumstantial evidence, "That's awful." No, circumstantial evidence is the best. Those are the circumstances. The only direct evidence is eyewitnesses and confessions, and both of those are fraught with problems. People confess to stuff all the time, which I don't...
+
+DOUG: Yeah, you'd be hard pressed. I could have done it, but I'm not going to confess to it. It could even be something really good. I'm like, "Nope, it wasn't me that made that cake that tasted amazing." Because then you might have to make another one. I don't need any part of that.
+
+## Why eyewitnesses are so unreliable
+
+NICK: That's interesting. I know you've got a side question too, Doug, but I've got one that just came up on that: the eyewitness part of it. That's one of the most often used in TV and film and books, an eyewitness, and it's one of the most unreliable forms of evidence there is. Talk about that a little bit.
+
+LYLE: Well, if the person knows the other person, that's a different animal. "I know John, and this was John. I saw John do this." Okay, that's a different kind of eyewitness. But if it's, "I saw a guy, he was six feet tall, he had brown hair and he was wearing a black parka," okay, that doesn't narrow it down a whole lot. So eyewitness accounts can become very problematic, because they're merely a suggestion. There was a famous psychological study where they had a room full of students, and a guy ran into the room with a gun and fired it. Obviously it was a blank gun. He ran out of the room, and they asked everybody to write down what they saw. They got a different sex, different race, different size, different clothing, different hair, different everything, because everybody sees things differently. They will focus on certain bits of what's before them. Everybody won't see everything. One may see the shoes because they like shoes. One may see a hat because, well, "I've got a hat like that." It can end up being very problematic.
+
+DOUG: My descriptions would always end up being like, "Well, he came in, and he looked like a short, bald Ryan Reynolds." That'd be the way I'd go.
+
+NICK: Or, "He looked exactly like Harrison Ford, if Harrison Ford was Hispanic." [unclear]
+
+LYLE: And then they would say, "Well, would you stand and put your hands behind your back?"
+
+NICK: That's probably true. The other problem is length of time with memory, right? It's why law enforcement want the eyewitness accounts right away, as soon as they get there, because the brain is amazing at filling in the gaps with what it thinks should be there. The further you get from the actual incident, the more it fills in with things influenced by your own subconscious and other things you've seen. So it becomes amazingly unreliable, which, as a mystery and thriller writer, is fascinating and really cool to use in plots.
+
+## The forensic mistakes crime writers make most
+
+DOUG: Very true. And like you said, I have trouble remembering my character's name from the page before, so I'm really not going to remember the guy who just ran through, shot a gun and ran away. I had another question, but I lost it somewhere along the way, so I'm going to jump back into some of ours. What forensic mistakes do you see crime writers making the most?
+
+LYLE: With modern things, it's not allowing for the digital evidence, but it's also DNA and fingerprints. People still don't seem to understand everything. If you just brush by something, you're going to leave your DNA on that something. It may be the edge of a counter, a front door, a car door, a tree in the yard. If you just brush against it, you're going to leave cells and your DNA there.
+
+NICK: There's too much, really, isn't there?
+
+LYLE: There's too much. It's everywhere. But it's got to be found, properly collected, properly stored, properly tested, properly analysed and then put in perspective. There are a lot of places where that can fall apart.
+
+## Timing, and the friend in the lab
+
+NICK: Timing is the big problem, and that's the one thing... We've talked to a lot of folks about this over time, people who are former law enforcement and so on, and the one thing you can't do in a book is follow realistic time. What they work with... getting DNA results can easily take months. What we need to happen in hours generally happens in weeks, and what we need to happen in days happens in months. But you just can't build that into a book that's interesting in the least, right?
+
+LYLE: No. What you do is have the cop have a friend in the lab, and he says, "I really need this now," and here it is. You can kind of do that. They can get a DNA profile in an hour or so if they've got a good sample. So it's not that hard to do. It's just getting it in the queue and getting it there.
+
+DOUG: That was going to be one of my questions, because historically we've heard a lot of stories about backlogs of rape kits and so on that never get investigated. They're just sitting there. From the forensic standpoint, is AI ever going to be able to help process those at some point, or is that an empty black hole that we're just looking down?
+
+LYLE: Sure it will, at some point. But the point is that if you don't have any data to put in, AI doesn't have anything to look at. You have to have the profile. It's like CODIS: it's great, but it's no good unless you've got something to upload. Fingerprints are great, but AFIS doesn't know you've got them until you upload them and it gets to compare them. That's where AI will come in. It can look at millions and millions and millions of things in a second. It can do so much so fast.
+
+## The future: phenotypical DNA and the spook world
+
+DOUG: I guess AI is going to be the future of forensics as well, just like everything else, correct? Are there things they're looking at now where, five years from now, you'll be like, "Okay, I've got to do another book, because it's changed so much"? Are you seeing anything in the future that might be coming down that way?
+
+LYLE: I think one of the interesting things is what I talked about earlier, phenotypical DNA. If they get that hammered out, you can take a DNA profile and actually get a picture of the person: they're this tall, they probably weigh this much, they have blue eyes, blonde hair, large eyes, a square jaw. All this stuff is genetically determined, but we don't know all the codes yet, all the keys. Again, AI can start analysing all that and come up with, "If this, then that, and if that, then this." And so that's going to be pretty cool. You leave your DNA behind, and they need your DNA sample to compare it to. But if they can make a picture of you that's pretty accurate, you're in trouble.
+
+NICK: Yeah, far more accurate. Again, we get back to the eyewitness, right? You've got three eyewitnesses, they describe the person, and you've got three completely different people.
+
+DOUG: But once they can create that, there's also face recognition, which I'm sure comes into play. Those are all the things you've got to think about when you're writing a thriller and trying to keep your protagonist or your antagonist out of sight of the cops for as long as you can.
+
+LYLE: And especially if you're writing spy versus spy, that kind of thing, because the spook world has the most high-tech stuff available in the world. It's not like your local police jurisdiction. The CIA has access to things where it's like, "Really? I didn't know they had that."
+
+DOUG: I always say that the minute they announce something new with AI, whether it's AI glasses or anything, somebody's already had that for a few years. So that's going to be all sorts of fun.
+
+## Sponsor: Author Nation
+
+AUTHORNATION: And now let's hear from this episode's sponsor. One of the biggest positives for me in 2026 was attending Author Nation for the first time. I've already signed up for 2027 and made sure to mark that time off on my calendar. Yeah, as authors we tend to cram the most writing time possible into our year, but every business needs a break, so make sure to build time into your schedule for education and networking experiences like Author Nation. Sign up for 2027 at authornation.live.
+
+## Misused jargon, and confusing versus boring the reader
+
+NICK: What's some of the CSI-related jargon you see in books and hear on shows that's really misused?
+
+DOUG: Dumb. I think the word is "dumb".
+
+NICK: Well, misused, right? Used out of place.
+
+LYLE: Well, one is profiling. The profilers don't really like that term. It only exists on TV; there's no technical term for that. But other than that, the terminology is the terminology, because it's scientific terminology. And when you're writing, how do you explain it so the reader can understand it, without stopping the story and going into a long dissertation about what it is and what it means?
+
+DOUG: Michael Crichton did that, though.
+
+LYLE: Well, let the context tell the reader why it's important and what it really means, rather than a long description. I've always said that if you have a choice between slightly confusing the reader or boring the reader, go for confusing, because then they have questions and they will go and look it up. But if they're bored, they don't care. "This is a dumb story, it's slow, I don't like these people, I don't want to spend any more time with them." The book goes in the bin.
+
+NICK: Or to the library.
+
+DOUG: Let somebody else read it, yeah.
+
+## What's new at Outliers Writing University
+
+DOUG: All right. So you mentioned at the beginning that you're also part of Outliers, and we are a couple of authors in the Outliers family, so thank you for including us. What's new at Outliers? What's ahead for 2027?
+
+LYLE: Lots of stuff. We're in the middle of a Donald Maass four-part series. We did one earlier in the year that was just fabulous, and he's doing one on deep story, deep engagement. He's done two of the four sessions; the next one's in January and the one after that's in February. Those have been very popular. And then in January we're going to have Renée O'Connor, who I've known since she was twelve years old. Renée was Gabrielle on *Xena*.
+
+DOUG: Yeah.
+
+LYLE: But she also runs a small Shakespearean theatre. She also directs and produces, and she teaches acting and a lot of other things. If you just remember her from Gabrielle, you don't really know who Renée is. She's very bright and very together. So we're going to have her for an hour-and-a-half or two-hour session, and we're going to talk about acting chops for creating characters. When they hand her a script, how does she approach creating that character? Because that's what we do. We have to get into that character's head and say, "Well, who is this person?" I'm just starting a book and I really don't know yet.
+
+NICK: That'll be really cool. That will be fascinating.
+
+LYLE: It's extremely popular. There are going to be a ton of people there.
+
+DOUG: Yeah, very cool. Can't wait.
+
+## A must-have reference for crime writers
+
+NICK: All right. Well, this has been brilliant, with good insight. The book's out there now. The old one has never been taken down, but this is the new, updated one, and if you're writing thrillers, mysteries, cozies, whatever, this is the book you need to keep on top of those facts. It's almost a must-have in your library if you're a mystery writer.
+
+LYLE: I even go back and look at it from time to time when I'm thinking about something and saying, "Well, I need a different idea. Let me just look at that section and see if there's anything I'm not thinking of that I should be thinking of." That kind of thing.
+
+## The best forensic twist: mirror twins and *A-List*
+
+NICK: Well, there are a couple of questions we always wrap up with, and we've asked you for your author superpower before, so we're going to twist that a little. What's your forensics superpower? What's the best forensic twist you've put in one of your books?
+
+LYLE: I had one where the killer and her twin sister were both suspects, but the DNA didn't match either one of them. Their DNA was the same, and obviously they looked identical, so they're identical twins, and they didn't do it. Well, here's the problem. There's a thing called mirror twins. And I actually met two girls at a restaurant down here in Dana Point once. I saw this girl, and she said, "Oh, that must have been my sister." And I said, "What?" And she pointed, and there was this identical, beautiful blonde girl standing right over there. I said, "Tell her to come over here." So she came, and they stood side by side, and you couldn't tell one from the other. But they were not identical twins. They were fraternal twins. So their DNA was the same... So basically, when they came in to do the DNA, they switched places in the middle of it, so they got the DNA from the same person. There's a whole mechanism for how they did that. Both of them look like identical twins, but they're not.
+
+DOUG: That's crazy.
+
+NICK: That's awesome, the bit where they switch places for the DNA test.
+
+LYLE: Yep. They did it on a movie set. They were shooting an epic in New Orleans. The book's called *A-List*, and it's all about an A-list actor who wakes up with a dead co-ed in his bed in the Monteleone Hotel, which is never a good thing.
+
+NICK: No, no.
+
+DOUG: Yeah, it's hard to get those cleaned up, even in the Monteleone. Hotel people are so weird about having dead bodies in their rooms. It's so strange.
+
+## The wheel of questions: favourite movie spy
+
+NICK: One more question for you. What have we got?
+
+DOUG: We've got the wheel. Oh, it's going to be a good one today. Let's see what we've got.
+
+NICK: You're getting enthusiastic with those spins.
+
+DOUG: I didn't mean to. I was like, "One dollar, one dollar." Who's your favourite movie spy?
+
+LYLE: Bond. James Bond.
+
+NICK: Not even a question for an Englishman. And Sean Connery over anybody else. Sorry. So what have you got, Doug?
+
+DOUG: I would go with the Saint. Still British. And I would probably have picked the George Sanders ones. They were classics.
+
+NICK: My dad was on an episode of *The Saint*.
+
+DOUG: Was that Roger Moore?
+
+LYLE: Really?
+
+NICK: Yes. They had something that involved cars or racing. I don't think I've ever seen the episode, but he's seen briefly, because he was involved in racing and they used the car in the background or something.
+
+DOUG: But was it the Roger Moore Saint, or a different one?
+
+NICK: Yes, the Roger Moore Saint. He was on the series, the old black-and-white series, and he was on set. You get a brief glimpse of him, I believe, in the background.
+
+DOUG: All right. I mean, Bond is way up there. I'm a big Bond fan, but I do love the Saint movies a lot.
+
+NICK: It'll be interesting to see what they do with the new Bond.
+
+LYLE: Well, interestingly, in this book I'm writing, *Writing Mysteries and Thrillers For Dummies*, I talk about how you've got to start with a bang. You don't want a whole lot of setup. I said, imagine if James Bond walked into M's office, sat there, and M said, "This is what we've got. This is the bad guy, and this is what we've got to do. You've got to go to the Caribbean, kill some people and find out some stuff." And then Q comes in and gives him a bunch of toys, and it's like, okay, when is something going to happen? But the Bond movies don't start that way.
+
+NICK: No, they start with a...
+
+LYLE: They start with Bond in a life-and-death struggle with someone, and it's really the end of his previous case. It's always a knockdown, drag-out shoot-out that gets your adrenaline rushing. And then he goes and sees Moneypenny and Q and gets his assignment. Now it all makes sense, because the reader's sitting there saying, "Well, look at all this stuff he's got to do. What could go wrong? You saw what happened with the last one."
+
+DOUG: Yeah. The inciting incident.
+
+LYLE: And the Bond movies were fantastic at that.
+
+NICK: Yes, they did a great job of them. Brilliant. Doug, thank you so much for joining us once again. It's always a pleasure.
+
+LYLE: Thank you.
+
+NICK: And for all you mystery and thriller writers out there, or any writers whose work might involve this: *Forensics for Dummies*.
+
+LYLE: Yep. It's coming January seventh. Thank you.
+
+## Wrap-up
+
+DOUG: Thank you so much, Doug. It's always nice to have D.P. Lyle on our show with us. He's a smart cookie, and that's a great resource.
+
+NICK: His book, and I know it's an update, but a significant update. Lots has changed in the past ten years.
+
+DOUG: So very cool. He's keeping it current, right? And as we said, it's kind of a must-have. If you're writing mysteries and thrillers, you need to know what the cops are looking for and what you need to be aware of. There's only so much you can get from just Googling, so this is a great way to pop in there and get some real information. I would recommend it, and it reads pretty well.
+
+NICK: Yeah, no, it's great. A great reference book. Remember those? We had reference books back in the day. They still have value.
+
+DOUG: In my day we had the *World Book*, and we had to look up everything in it.
+
+NICK: Well, and now you can get this as an ebook, which is searchable.
+
+DOUG: It is. So it's perfect. And of course, if you enjoyed the show, we had a great bonus question with him, so check us out at patreon.com/thetwoauthorspodcast.
+
+NICK: Turbocharged Patreon.
+
+DOUG: Turbocharged. It's going to be awesome. Come on over; it really does help us. We do this as a labour of love, so it'd be nice if we broke even on it sometimes. And make sure you check out our good friends at Vellum, who've also helped us keep it going. We love them. They're the best. Go and check them out at tryvellum.com/twoauthors, which tells them that you got that information from us. You'll find that link in the show notes, along with links for Doug's stuff and everything else.
+
+NICK: And we'll be back next week with a new episode of The Two Authors' Podcast.
+
+DOUG: Until next time, be cool to each other.
+
+NICK: Fair winds and following seas.
+
+ANNOUNCER: You've been listening to The Two Authors' Podcast with Nicholas Harvey and Douglas Pratt. Subscribe on your favourite platform for new shows coming every week.
